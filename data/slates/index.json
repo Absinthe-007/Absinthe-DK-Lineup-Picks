@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01T04:38+00:00",
- "week": 12,
+ "updated": "2026-12-01T10:10+00:00",
+ "week": 13,
  "default": 157298,
  "slates": [
   {
@@ -14,11 +14,11 @@
    "matched": {
     "sleeper": 713,
     "espn": 529,
-    "fantasypros": 246,
-    "cbs": 378,
+    "fantasypros": 296,
+    "cbs": 379,
     "numberfire": 0,
-    "dff": 33,
-    "props": 40
+    "dff": 41,
+    "props": 56
    }
   },
   {
@@ -32,11 +32,11 @@
    "matched": {
     "sleeper": 556,
     "espn": 411,
-    "fantasypros": 191,
-    "cbs": 294,
+    "fantasypros": 230,
+    "cbs": 296,
     "numberfire": 0,
     "dff": 26,
-    "props": 14
+    "props": 21
    }
   },
   {
@@ -50,10 +50,10 @@
    "matched": {
     "sleeper": 61,
     "espn": 45,
-    "fantasypros": 17,
+    "fantasypros": 25,
     "cbs": 32,
     "numberfire": 0,
-    "dff": 2,
+    "dff": 10,
     "props": 14
    }
   }
