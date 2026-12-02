@@ -111,3 +111,10 @@ injury opening, matchup, weather, ownership), which sources were closest, and wh
 - sleepers: Bears 16.0 (4.32x)
 - Boom players: Ted Hurst III $3000 22.6 pts (proj 2.95), Mitchell Evans $2500 15.4 pts (proj 3.18), Jonah Coleman $6300 37.9 pts (proj 17.83), Dak Prescott $6700 38.9 pts (proj 23.5), Sterling Shepard $3000 16.4 pts (proj 0.27), Travis Kelce $4700 25.4 pts (proj 11.97), Ashton Jeanty $5500 27.9 pts (proj 12.87), Fernando Mendoza $5000 23.88 pts (proj 12.9), Rashod Bateman $3200 14.7 pts (proj 3.01), Emmett Johnson $6000 27.3 pts (proj 21.0)
 - Source MAE so far: sleeper 4.828, blend 4.844, dff 4.937, espn 4.938, fantasypros 4.979, cbs 5.134, dkavg 5.248, props 5.257, numberfire 5.295
+
+## Week 12 results (auto-graded 2026-12-02T10:59+00:00)
+- Max-points lineup: projected 138.9, scored 157.7 (hindsight optimal 250.6)
+- mustPlays: Christian McCaffrey 19.1 (2.22x), Brock Purdy None (0.0x), George Kittle 13.5 (2.08x), A.J. Brown 0.0 (0.0x)
+- sleepers: Brandin Cooks 0.0 (0.0x), Corey Kiner 2.8 (0.57x), Efton Chism III 0.0 (0.0x), Antonio Williams 7.2 (1.67x), Jacob Cowing 0.0 (0.0x), Austin Ekeler 5.9 (1.28x), Kyle Williams 0.0 (0.0x), Eli Raridon 9.9 (3.3x), Patriots 12.0 (4.44x)
+- Boom players: Rhamondre Stevenson $5900 45.0 pts (proj 11.56), Malachi Fields $3800 27.0 pts (proj 6.91), Greg Dulcich $2900 17.8 pts (proj 7.09), Commanders $3200 18.0 pts (proj 6.93), Jonathan Taylor $6900 35.9 pts (proj 16.34), Vikings $3500 18.0 pts (proj 8.88), 49ers $3000 14.0 pts (proj 6.59), Mac Jones $4000 17.8 pts (proj 11.26), Patriots $2700 12.0 pts (proj 7.27), Carnell Tate $5700 25.1 pts (proj 12.38)
+- Source MAE so far: sleeper 4.802, blend 4.834, espn 4.932, fantasypros 4.998, dff 5.048, cbs 5.145, dkavg 5.233, numberfire 5.262, props 5.272
