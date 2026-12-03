@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T12:25+00:00",
+ "updated": "2026-12-03T16:30+00:00",
  "week": 13,
  "default": 157298,
  "slates": [
@@ -10,15 +10,15 @@
    "games": 14,
    "featured": false,
    "type": "classic",
-   "players": 725,
+   "players": 735,
    "matched": {
-    "sleeper": 709,
-    "espn": 526,
-    "fantasypros": 343,
-    "cbs": 380,
-    "numberfire": 494,
-    "dff": 91,
-    "props": 137
+    "sleeper": 718,
+    "espn": 531,
+    "fantasypros": 275,
+    "cbs": 381,
+    "numberfire": 503,
+    "dff": 129,
+    "props": 148
    }
   },
   {
@@ -28,15 +28,15 @@
    "games": 11,
    "featured": true,
    "type": "classic",
-   "players": 566,
+   "players": 575,
    "matched": {
-    "sleeper": 552,
-    "espn": 408,
-    "fantasypros": 266,
+    "sleeper": 559,
+    "espn": 414,
+    "fantasypros": 214,
     "cbs": 297,
-    "numberfire": 386,
-    "dff": 78,
-    "props": 91
+    "numberfire": 393,
+    "dff": 116,
+    "props": 101
    }
   },
   {
@@ -46,15 +46,15 @@
    "games": 13,
    "featured": false,
    "type": "classic",
-   "players": 672,
+   "players": 676,
    "matched": {
-    "sleeper": 659,
-    "espn": 487,
-    "fantasypros": 317,
-    "cbs": 352,
-    "numberfire": 453,
-    "dff": 82,
-    "props": 118
+    "sleeper": 661,
+    "espn": 490,
+    "fantasypros": 255,
+    "cbs": 353,
+    "numberfire": 463,
+    "dff": 120,
+    "props": 129
    }
   },
   {
@@ -64,15 +64,51 @@
    "games": 7,
    "featured": false,
    "type": "classic",
-   "players": 361,
+   "players": 365,
    "matched": {
-    "sleeper": 354,
-    "espn": 255,
-    "fantasypros": 170,
-    "cbs": 186,
-    "numberfire": 240,
+    "sleeper": 357,
+    "espn": 257,
+    "fantasypros": 141,
+    "cbs": 188,
+    "numberfire": 245,
     "dff": 71,
-    "props": 49
+    "props": 59
+   }
+  },
+  {
+   "id": 157400,
+   "name": "Afternoon Only",
+   "start": "2026-12-06T16:05",
+   "games": 4,
+   "featured": true,
+   "type": "classic",
+   "players": 205,
+   "matched": {
+    "sleeper": 201,
+    "espn": 156,
+    "fantasypros": 73,
+    "cbs": 109,
+    "numberfire": 147,
+    "dff": 45,
+    "props": 42
+   }
+  },
+  {
+   "id": 157401,
+   "name": "Afternoon Turbo",
+   "start": "2026-12-06T16:25",
+   "games": 2,
+   "featured": false,
+   "type": "classic",
+   "players": 98,
+   "matched": {
+    "sleeper": 97,
+    "espn": 75,
+    "fantasypros": 36,
+    "cbs": 55,
+    "numberfire": 77,
+    "dff": 25,
+    "props": 26
    }
   },
   {
@@ -86,11 +122,11 @@
    "matched": {
     "sleeper": 61,
     "espn": 45,
-    "fantasypros": 28,
+    "fantasypros": 23,
     "cbs": 31,
     "numberfire": 39,
     "dff": 10,
-    "props": 20
+    "props": 21
    }
   },
   {
@@ -104,11 +140,11 @@
    "matched": {
     "sleeper": 55,
     "espn": 38,
-    "fantasypros": 24,
+    "fantasypros": 22,
     "cbs": 29,
-    "numberfire": 39,
+    "numberfire": 40,
     "dff": 10,
-    "props": 9
+    "props": 12
    }
   },
   {
@@ -120,13 +156,13 @@
    "type": "showdown",
    "players": 52,
    "matched": {
-    "sleeper": 52,
+    "sleeper": 51,
     "espn": 38,
-    "fantasypros": 26,
+    "fantasypros": 22,
     "cbs": 28,
     "numberfire": 32,
     "dff": 10,
-    "props": 9
+    "props": 11
    }
   },
   {
@@ -136,15 +172,15 @@
    "games": 1,
    "featured": true,
    "type": "showdown",
-   "players": 49,
+   "players": 50,
    "matched": {
-    "sleeper": 49,
-    "espn": 35,
-    "fantasypros": 22,
-    "cbs": 26,
-    "numberfire": 32,
+    "sleeper": 50,
+    "espn": 36,
+    "fantasypros": 21,
+    "cbs": 27,
+    "numberfire": 33,
     "dff": 11,
-    "props": 10
+    "props": 13
    }
   },
   {
@@ -158,11 +194,11 @@
    "matched": {
     "sleeper": 50,
     "espn": 39,
-    "fantasypros": 28,
+    "fantasypros": 22,
     "cbs": 32,
     "numberfire": 32,
     "dff": 10,
-    "props": 3
+    "props": 7
    }
   },
   {
@@ -172,15 +208,15 @@
    "games": 1,
    "featured": false,
    "type": "showdown",
-   "players": 59,
+   "players": 60,
    "matched": {
-    "sleeper": 58,
+    "sleeper": 59,
     "espn": 45,
-    "fantasypros": 29,
-    "cbs": 31,
+    "fantasypros": 22,
+    "cbs": 32,
     "numberfire": 33,
     "dff": 10,
-    "props": 5
+    "props": 9
    }
   },
   {
@@ -190,15 +226,15 @@
    "games": 1,
    "featured": false,
    "type": "showdown",
-   "players": 51,
+   "players": 52,
    "matched": {
-    "sleeper": 49,
-    "espn": 36,
-    "fantasypros": 26,
+    "sleeper": 50,
+    "espn": 37,
+    "fantasypros": 21,
     "cbs": 28,
-    "numberfire": 38,
+    "numberfire": 39,
     "dff": 10,
-    "props": 7
+    "props": 9
    }
   },
   {
@@ -208,15 +244,105 @@
    "games": 1,
    "featured": false,
    "type": "showdown",
+   "players": 57,
+   "matched": {
+    "sleeper": 56,
+    "espn": 38,
+    "fantasypros": 25,
+    "cbs": 26,
+    "numberfire": 36,
+    "dff": 10,
+    "props": 9
+   }
+  },
+  {
+   "id": 157411,
+   "name": "PHI @ ARI",
+   "start": "2026-12-06T16:05",
+   "games": 1,
+   "featured": false,
+   "type": "showdown",
    "players": 56,
    "matched": {
-    "sleeper": 55,
-    "espn": 38,
-    "fantasypros": 29,
-    "cbs": 26,
-    "numberfire": 34,
+    "sleeper": 54,
+    "espn": 45,
+    "fantasypros": 21,
+    "cbs": 28,
+    "numberfire": 33,
     "dff": 10,
-    "props": 6
+    "props": 3
+   }
+  },
+  {
+   "id": 157412,
+   "name": "MIA @ DEN",
+   "start": "2026-12-06T16:05",
+   "games": 1,
+   "featured": false,
+   "type": "showdown",
+   "players": 55,
+   "matched": {
+    "sleeper": 54,
+    "espn": 40,
+    "fantasypros": 20,
+    "cbs": 30,
+    "numberfire": 37,
+    "dff": 10,
+    "props": 15
+   }
+  },
+  {
+   "id": 157413,
+   "name": "BUF @ NE",
+   "start": "2026-12-06T16:25",
+   "games": 1,
+   "featured": true,
+   "type": "showdown",
+   "players": 51,
+   "matched": {
+    "sleeper": 51,
+    "espn": 39,
+    "fantasypros": 19,
+    "cbs": 27,
+    "numberfire": 38,
+    "dff": 12,
+    "props": 15
+   }
+  },
+  {
+   "id": 157414,
+   "name": "CAR @ MIN",
+   "start": "2026-12-06T16:25",
+   "games": 1,
+   "featured": false,
+   "type": "showdown",
+   "players": 51,
+   "matched": {
+    "sleeper": 50,
+    "espn": 40,
+    "fantasypros": 21,
+    "cbs": 32,
+    "numberfire": 39,
+    "dff": 13,
+    "props": 13
+   }
+  },
+  {
+   "id": 157415,
+   "name": "HOU @ PIT",
+   "start": "2026-12-06T20:20",
+   "games": 1,
+   "featured": true,
+   "type": "showdown",
+   "players": 53,
+   "matched": {
+    "sleeper": 52,
+    "espn": 43,
+    "fantasypros": 24,
+    "cbs": 33,
+    "numberfire": 37,
+    "dff": 1,
+    "props": 18
    }
   }
  ]
