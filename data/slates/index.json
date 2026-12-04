@@ -1,26 +1,8 @@
 {
- "updated": "2026-12-03T16:30+00:00",
+ "updated": "2026-12-04T10:48+00:00",
  "week": 13,
  "default": 157298,
  "slates": [
-  {
-   "id": 157397,
-   "name": "Thu-Mon",
-   "start": "2026-12-03T20:15",
-   "games": 14,
-   "featured": false,
-   "type": "classic",
-   "players": 735,
-   "matched": {
-    "sleeper": 718,
-    "espn": 531,
-    "fantasypros": 275,
-    "cbs": 381,
-    "numberfire": 503,
-    "dff": 129,
-    "props": 148
-   }
-  },
   {
    "id": 157298,
    "name": "Main",
@@ -28,15 +10,15 @@
    "games": 11,
    "featured": true,
    "type": "classic",
-   "players": 575,
+   "players": 579,
    "matched": {
-    "sleeper": 559,
-    "espn": 414,
-    "fantasypros": 214,
-    "cbs": 297,
-    "numberfire": 393,
+    "sleeper": 563,
+    "espn": 413,
+    "fantasypros": 368,
+    "cbs": 295,
+    "numberfire": 394,
     "dff": 116,
-    "props": 101
+    "props": 131
    }
   },
   {
@@ -46,15 +28,15 @@
    "games": 13,
    "featured": false,
    "type": "classic",
-   "players": 676,
+   "players": 683,
    "matched": {
-    "sleeper": 661,
-    "espn": 490,
-    "fantasypros": 255,
-    "cbs": 353,
-    "numberfire": 463,
-    "dff": 120,
-    "props": 129
+    "sleeper": 667,
+    "espn": 491,
+    "fantasypros": 435,
+    "cbs": 352,
+    "numberfire": 465,
+    "dff": 141,
+    "props": 159
    }
   },
   {
@@ -64,15 +46,15 @@
    "games": 7,
    "featured": false,
    "type": "classic",
-   "players": 365,
+   "players": 366,
    "matched": {
-    "sleeper": 357,
-    "espn": 257,
-    "fantasypros": 141,
-    "cbs": 188,
-    "numberfire": 245,
+    "sleeper": 358,
+    "espn": 256,
+    "fantasypros": 241,
+    "cbs": 187,
+    "numberfire": 246,
     "dff": 71,
-    "props": 59
+    "props": 80
    }
   },
   {
@@ -82,15 +64,15 @@
    "games": 4,
    "featured": true,
    "type": "classic",
-   "players": 205,
+   "players": 209,
    "matched": {
-    "sleeper": 201,
+    "sleeper": 204,
     "espn": 156,
-    "fantasypros": 73,
-    "cbs": 109,
+    "fantasypros": 126,
+    "cbs": 108,
     "numberfire": 147,
     "dff": 45,
-    "props": 42
+    "props": 51
    }
   },
   {
@@ -100,33 +82,33 @@
    "games": 2,
    "featured": false,
    "type": "classic",
-   "players": 98,
+   "players": 99,
    "matched": {
-    "sleeper": 97,
+    "sleeper": 98,
     "espn": 75,
-    "fantasypros": 36,
+    "fantasypros": 61,
     "cbs": 55,
     "numberfire": 77,
     "dff": 25,
-    "props": 26
+    "props": 27
    }
   },
   {
-   "id": 157403,
-   "name": "KC @ LAR",
-   "start": "2026-12-03T20:15",
-   "games": 1,
-   "featured": true,
-   "type": "showdown",
-   "players": 62,
+   "id": 157402,
+   "name": "Primetime",
+   "start": "2026-12-06T20:20",
+   "games": 2,
+   "featured": false,
+   "type": "classic",
+   "players": 104,
    "matched": {
-    "sleeper": 61,
-    "espn": 45,
-    "fantasypros": 23,
-    "cbs": 31,
-    "numberfire": 39,
-    "dff": 10,
-    "props": 21
+    "sleeper": 103,
+    "espn": 79,
+    "fantasypros": 67,
+    "cbs": 57,
+    "numberfire": 72,
+    "dff": 25,
+    "props": 28
    }
   },
   {
@@ -140,11 +122,11 @@
    "matched": {
     "sleeper": 55,
     "espn": 38,
-    "fantasypros": 22,
+    "fantasypros": 34,
     "cbs": 29,
     "numberfire": 40,
     "dff": 10,
-    "props": 12
+    "props": 14
    }
   },
   {
@@ -157,12 +139,12 @@
    "players": 52,
    "matched": {
     "sleeper": 51,
-    "espn": 38,
-    "fantasypros": 22,
+    "espn": 37,
+    "fantasypros": 36,
     "cbs": 28,
-    "numberfire": 32,
+    "numberfire": 33,
     "dff": 10,
-    "props": 11
+    "props": 14
    }
   },
   {
@@ -176,7 +158,7 @@
    "matched": {
     "sleeper": 50,
     "espn": 36,
-    "fantasypros": 21,
+    "fantasypros": 35,
     "cbs": 27,
     "numberfire": 33,
     "dff": 11,
@@ -190,15 +172,15 @@
    "games": 1,
    "featured": false,
    "type": "showdown",
-   "players": 52,
+   "players": 53,
    "matched": {
-    "sleeper": 50,
+    "sleeper": 51,
     "espn": 39,
-    "fantasypros": 22,
-    "cbs": 32,
+    "fantasypros": 39,
+    "cbs": 30,
     "numberfire": 32,
     "dff": 10,
-    "props": 7
+    "props": 17
    }
   },
   {
@@ -212,7 +194,7 @@
    "matched": {
     "sleeper": 59,
     "espn": 45,
-    "fantasypros": 22,
+    "fantasypros": 39,
     "cbs": 32,
     "numberfire": 33,
     "dff": 10,
@@ -230,11 +212,11 @@
    "matched": {
     "sleeper": 50,
     "espn": 37,
-    "fantasypros": 21,
+    "fantasypros": 34,
     "cbs": 28,
     "numberfire": 39,
     "dff": 10,
-    "props": 9
+    "props": 14
    }
   },
   {
@@ -248,11 +230,11 @@
    "matched": {
     "sleeper": 56,
     "espn": 38,
-    "fantasypros": 25,
-    "cbs": 26,
+    "fantasypros": 38,
+    "cbs": 27,
     "numberfire": 36,
     "dff": 10,
-    "props": 9
+    "props": 13
    }
   },
   {
@@ -262,15 +244,15 @@
    "games": 1,
    "featured": false,
    "type": "showdown",
-   "players": 56,
+   "players": 59,
    "matched": {
-    "sleeper": 54,
+    "sleeper": 57,
     "espn": 45,
-    "fantasypros": 21,
+    "fantasypros": 35,
     "cbs": 28,
     "numberfire": 33,
     "dff": 10,
-    "props": 3
+    "props": 13
    }
   },
   {
@@ -282,10 +264,10 @@
    "type": "showdown",
    "players": 55,
    "matched": {
-    "sleeper": 54,
+    "sleeper": 53,
     "espn": 40,
-    "fantasypros": 20,
-    "cbs": 30,
+    "fantasypros": 34,
+    "cbs": 29,
     "numberfire": 37,
     "dff": 10,
     "props": 15
@@ -302,8 +284,8 @@
    "matched": {
     "sleeper": 51,
     "espn": 39,
-    "fantasypros": 19,
-    "cbs": 27,
+    "fantasypros": 31,
+    "cbs": 29,
     "numberfire": 38,
     "dff": 12,
     "props": 15
@@ -316,15 +298,15 @@
    "games": 1,
    "featured": false,
    "type": "showdown",
-   "players": 51,
+   "players": 52,
    "matched": {
-    "sleeper": 50,
+    "sleeper": 51,
     "espn": 40,
-    "fantasypros": 21,
-    "cbs": 32,
+    "fantasypros": 34,
+    "cbs": 30,
     "numberfire": 39,
     "dff": 13,
-    "props": 13
+    "props": 16
    }
   },
   {
@@ -338,11 +320,29 @@
    "matched": {
     "sleeper": 52,
     "espn": 43,
-    "fantasypros": 24,
+    "fantasypros": 35,
     "cbs": 33,
     "numberfire": 37,
-    "dff": 1,
+    "dff": 12,
     "props": 18
+   }
+  },
+  {
+   "id": 157416,
+   "name": "DAL @ SEA",
+   "start": "2026-12-07T20:15",
+   "games": 1,
+   "featured": true,
+   "type": "showdown",
+   "players": 55,
+   "matched": {
+    "sleeper": 55,
+    "espn": 40,
+    "fantasypros": 36,
+    "cbs": 28,
+    "numberfire": 35,
+    "dff": 13,
+    "props": 14
    }
   }
  ]
