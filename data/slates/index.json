@@ -1,98 +1,8 @@
 {
- "updated": "2026-12-05T21:52+00:00",
+ "updated": "2026-12-06T21:47+00:00",
  "week": 13,
- "default": 157298,
+ "default": 157402,
  "slates": [
-  {
-   "id": 157298,
-   "name": "Main",
-   "start": "2026-12-06T13:00",
-   "games": 11,
-   "featured": true,
-   "type": "classic",
-   "players": 579,
-   "matched": {
-    "sleeper": 563,
-    "espn": 414,
-    "fantasypros": 377,
-    "cbs": 295,
-    "numberfire": 396,
-    "dff": 106,
-    "props": 162
-   }
-  },
-  {
-   "id": 157399,
-   "name": "Sun-Mon",
-   "start": "2026-12-06T13:00",
-   "games": 13,
-   "featured": false,
-   "type": "classic",
-   "players": 683,
-   "matched": {
-    "sleeper": 666,
-    "espn": 492,
-    "fantasypros": 446,
-    "cbs": 350,
-    "numberfire": 467,
-    "dff": 131,
-    "props": 189
-   }
-  },
-  {
-   "id": 157398,
-   "name": "Early Only",
-   "start": "2026-12-06T13:00",
-   "games": 7,
-   "featured": false,
-   "type": "classic",
-   "players": 366,
-   "matched": {
-    "sleeper": 358,
-    "espn": 257,
-    "fantasypros": 245,
-    "cbs": 183,
-    "numberfire": 247,
-    "dff": 63,
-    "props": 101
-   }
-  },
-  {
-   "id": 157400,
-   "name": "Afternoon Only",
-   "start": "2026-12-06T16:05",
-   "games": 4,
-   "featured": true,
-   "type": "classic",
-   "players": 209,
-   "matched": {
-    "sleeper": 204,
-    "espn": 156,
-    "fantasypros": 131,
-    "cbs": 112,
-    "numberfire": 148,
-    "dff": 43,
-    "props": 61
-   }
-  },
-  {
-   "id": 157401,
-   "name": "Afternoon Turbo",
-   "start": "2026-12-06T16:25",
-   "games": 2,
-   "featured": false,
-   "type": "classic",
-   "players": 99,
-   "matched": {
-    "sleeper": 98,
-    "espn": 75,
-    "fantasypros": 68,
-    "cbs": 56,
-    "numberfire": 77,
-    "dff": 25,
-    "props": 32
-   }
-  },
   {
    "id": 157402,
    "name": "Primetime",
@@ -104,209 +14,11 @@
    "matched": {
     "sleeper": 103,
     "espn": 79,
-    "fantasypros": 69,
-    "cbs": 55,
+    "fantasypros": 71,
+    "cbs": 54,
     "numberfire": 72,
     "dff": 25,
-    "props": 27
-   }
-  },
-  {
-   "id": 157404,
-   "name": "JAX @ CHI",
-   "start": "2026-12-06T13:00",
-   "games": 1,
-   "featured": false,
-   "type": "showdown",
-   "players": 52,
-   "matched": {
-    "sleeper": 51,
-    "espn": 37,
-    "fantasypros": 33,
-    "cbs": 25,
-    "numberfire": 33,
-    "dff": 10,
-    "props": 18
-   }
-  },
-  {
-   "id": 157405,
-   "name": "DET @ ATL",
-   "start": "2026-12-06T13:00",
-   "games": 1,
-   "featured": true,
-   "type": "showdown",
-   "players": 50,
-   "matched": {
-    "sleeper": 50,
-    "espn": 36,
-    "fantasypros": 37,
-    "cbs": 28,
-    "numberfire": 34,
-    "dff": 11,
-    "props": 12
-   }
-  },
-  {
-   "id": 157406,
-   "name": "LAC @ TB",
-   "start": "2026-12-06T13:00",
-   "games": 1,
-   "featured": false,
-   "type": "showdown",
-   "players": 53,
-   "matched": {
-    "sleeper": 51,
-    "espn": 39,
-    "fantasypros": 39,
-    "cbs": 29,
-    "numberfire": 32,
-    "dff": 10,
-    "props": 18
-   }
-  },
-  {
-   "id": 157407,
-   "name": "SF @ NYG",
-   "start": "2026-12-06T13:00",
-   "games": 1,
-   "featured": false,
-   "type": "showdown",
-   "players": 60,
-   "matched": {
-    "sleeper": 59,
-    "espn": 45,
-    "fantasypros": 41,
-    "cbs": 29,
-    "numberfire": 33,
-    "dff": 10,
-    "props": 15
-   }
-  },
-  {
-   "id": 157408,
-   "name": "CIN @ CLE",
-   "start": "2026-12-06T13:00",
-   "games": 1,
-   "featured": false,
-   "type": "showdown",
-   "players": 52,
-   "matched": {
-    "sleeper": 50,
-    "espn": 38,
-    "fantasypros": 34,
-    "cbs": 28,
-    "numberfire": 39,
-    "dff": 10,
-    "props": 18
-   }
-  },
-  {
-   "id": 157410,
-   "name": "WAS @ TEN",
-   "start": "2026-12-06T13:00",
-   "games": 1,
-   "featured": false,
-   "type": "showdown",
-   "players": 57,
-   "matched": {
-    "sleeper": 56,
-    "espn": 38,
-    "fantasypros": 38,
-    "cbs": 28,
-    "numberfire": 36,
-    "dff": 10,
-    "props": 18
-   }
-  },
-  {
-   "id": 157746,
-   "name": "GB @ NO",
-   "start": "2026-12-06T13:00",
-   "games": 1,
-   "featured": false,
-   "type": "showdown",
-   "players": 56,
-   "matched": {
-    "sleeper": 55,
-    "espn": 38,
-    "fantasypros": 37,
-    "cbs": 30,
-    "numberfire": 40,
-    "dff": 10,
-    "props": 16
-   }
-  },
-  {
-   "id": 157411,
-   "name": "PHI @ ARI",
-   "start": "2026-12-06T16:05",
-   "games": 1,
-   "featured": false,
-   "type": "showdown",
-   "players": 59,
-   "matched": {
-    "sleeper": 57,
-    "espn": 45,
-    "fantasypros": 33,
-    "cbs": 28,
-    "numberfire": 34,
-    "dff": 10,
-    "props": 18
-   }
-  },
-  {
-   "id": 157412,
-   "name": "MIA @ DEN",
-   "start": "2026-12-06T16:05",
-   "games": 1,
-   "featured": false,
-   "type": "showdown",
-   "players": 55,
-   "matched": {
-    "sleeper": 53,
-    "espn": 40,
-    "fantasypros": 34,
-    "cbs": 32,
-    "numberfire": 37,
-    "dff": 10,
-    "props": 15
-   }
-  },
-  {
-   "id": 157413,
-   "name": "BUF @ NE",
-   "start": "2026-12-06T16:25",
-   "games": 1,
-   "featured": true,
-   "type": "showdown",
-   "players": 51,
-   "matched": {
-    "sleeper": 51,
-    "espn": 39,
-    "fantasypros": 34,
-    "cbs": 30,
-    "numberfire": 38,
-    "dff": 14,
-    "props": 19
-   }
-  },
-  {
-   "id": 157414,
-   "name": "CAR @ MIN",
-   "start": "2026-12-06T16:25",
-   "games": 1,
-   "featured": false,
-   "type": "showdown",
-   "players": 52,
-   "matched": {
-    "sleeper": 51,
-    "espn": 40,
-    "fantasypros": 38,
-    "cbs": 30,
-    "numberfire": 39,
-    "dff": 14,
-    "props": 17
+    "props": 31
    }
   },
   {
@@ -320,10 +32,10 @@
    "matched": {
     "sleeper": 52,
     "espn": 43,
-    "fantasypros": 35,
+    "fantasypros": 39,
     "cbs": 33,
     "numberfire": 37,
-    "dff": 15,
+    "dff": 16,
     "props": 19
    }
   },
@@ -338,11 +50,11 @@
    "matched": {
     "sleeper": 55,
     "espn": 40,
-    "fantasypros": 38,
-    "cbs": 26,
+    "fantasypros": 36,
+    "cbs": 25,
     "numberfire": 35,
     "dff": 13,
-    "props": 12
+    "props": 16
    }
   }
  ]
