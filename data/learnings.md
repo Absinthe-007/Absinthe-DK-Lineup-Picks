@@ -118,3 +118,10 @@ injury opening, matchup, weather, ownership), which sources were closest, and wh
 - sleepers: Brandin Cooks 0.0 (0.0x), Corey Kiner 2.8 (0.57x), Efton Chism III 0.0 (0.0x), Antonio Williams 7.2 (1.67x), Jacob Cowing 0.0 (0.0x), Austin Ekeler 5.9 (1.28x), Kyle Williams 0.0 (0.0x), Eli Raridon 9.9 (3.3x), Patriots 12.0 (4.44x)
 - Boom players: Rhamondre Stevenson $5900 45.0 pts (proj 11.56), Malachi Fields $3800 27.0 pts (proj 6.91), Greg Dulcich $2900 17.8 pts (proj 7.09), Commanders $3200 18.0 pts (proj 6.93), Jonathan Taylor $6900 35.9 pts (proj 16.34), Vikings $3500 18.0 pts (proj 8.88), 49ers $3000 14.0 pts (proj 6.59), Mac Jones $4000 17.8 pts (proj 11.26), Patriots $2700 12.0 pts (proj 7.27), Carnell Tate $5700 25.1 pts (proj 12.38)
 - Source MAE so far: sleeper 4.802, blend 4.834, espn 4.932, fantasypros 4.998, dff 5.048, cbs 5.145, dkavg 5.233, numberfire 5.262, props 5.272
+
+## Week 13 results (auto-graded 2026-12-08T23:38+00:00)
+- Max-points lineup: projected 140.4, scored 97.2 (hindsight optimal 260.6)
+- mustPlays: Christian McCaffrey 24.8 (2.82x), Brock Purdy 32.32 (4.68x), George Kittle 14.8 (2.35x)
+- sleepers: Brandin Cooks 0.0 (0.0x), Corey Kiner 1.6 (0.34x), Efton Chism III 0.0 (0.0x), Antonio Williams None (0.0x), Jacob Cowing 0.0 (0.0x), Austin Ekeler 5.2 (1.27x), Kyle Williams 0.0 (0.0x), Eli Raridon 14.1 (5.04x), Bears 12.0 (4.29x), Patriots 2.0 (0.95x)
+- Boom players: Reggie Virgil $3000 28.4 pts (proj 2.11), Pat Bryant $3900 34.5 pts (proj 7.77), Harrison Wallace III $3300 24.4 pts (proj 5.81), Kedon Slovis $4100 26.36 pts (proj 10.29), Rome Odunze $5200 32.9 pts (proj 12.88), Carnell Tate $6000 33.7 pts (proj 13.02), Darnell Mooney $3000 16.6 pts (proj 2.66), Justin Jefferson $8100 43.9 pts (proj 18.51), Keenan Allen $4300 22.9 pts (proj 8.76), Marcus Mariota $4000 20.5 pts (proj 0.0)
+- Source MAE so far: sleeper 4.783, blend 4.819, espn 4.896, fantasypros 4.961, cbs 5.103, dff 5.109, dkavg 5.217, props 5.251, numberfire 5.303

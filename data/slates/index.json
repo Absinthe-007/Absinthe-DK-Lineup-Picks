@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T07:16+00:00",
+ "updated": "2026-12-08T23:38+00:00",
  "week": 14,
  "default": 157848,
  "slates": [
@@ -12,13 +12,13 @@
    "type": "classic",
    "players": 775,
    "matched": {
-    "sleeper": 763,
+    "sleeper": 762,
     "espn": 565,
-    "fantasypros": 290,
-    "cbs": 386,
-    "numberfire": 0,
-    "dff": 0,
-    "props": 43
+    "fantasypros": 341,
+    "cbs": 387,
+    "numberfire": 529,
+    "dff": 25,
+    "props": 62
    }
   },
   {
@@ -30,11 +30,47 @@
    "type": "classic",
    "players": 624,
    "matched": {
-    "sleeper": 614,
+    "sleeper": 613,
     "espn": 450,
-    "fantasypros": 228,
-    "cbs": 312,
-    "numberfire": 0,
+    "fantasypros": 272,
+    "cbs": 313,
+    "numberfire": 423,
+    "dff": 0,
+    "props": 39
+   }
+  },
+  {
+   "id": 157850,
+   "name": "Sun-Mon",
+   "start": "2026-12-13T13:00",
+   "games": 14,
+   "featured": false,
+   "type": "classic",
+   "players": 725,
+   "matched": {
+    "sleeper": 714,
+    "espn": 526,
+    "fantasypros": 319,
+    "cbs": 365,
+    "numberfire": 491,
+    "dff": 0,
+    "props": 48
+   }
+  },
+  {
+   "id": 157849,
+   "name": "Early Only",
+   "start": "2026-12-13T13:00",
+   "games": 9,
+   "featured": false,
+   "type": "classic",
+   "players": 466,
+   "matched": {
+    "sleeper": 458,
+    "espn": 329,
+    "fantasypros": 204,
+    "cbs": 234,
+    "numberfire": 319,
     "dff": 0,
     "props": 25
    }
@@ -50,11 +86,173 @@
    "matched": {
     "sleeper": 53,
     "espn": 42,
-    "fantasypros": 20,
+    "fantasypros": 25,
     "cbs": 24,
-    "numberfire": 0,
-    "dff": 0,
+    "numberfire": 38,
+    "dff": 26,
     "props": 15
+   }
+  },
+  {
+   "id": 157855,
+   "name": "DEN @ NYJ",
+   "start": "2026-12-13T13:00",
+   "games": 1,
+   "featured": false,
+   "type": "showdown",
+   "players": 53,
+   "matched": {
+    "sleeper": 51,
+    "espn": 39,
+    "fantasypros": 24,
+    "cbs": 30,
+    "numberfire": 40,
+    "dff": 0,
+    "props": 0
+   }
+  },
+  {
+   "id": 157856,
+   "name": "NO @ CAR",
+   "start": "2026-12-13T13:00",
+   "games": 1,
+   "featured": false,
+   "type": "showdown",
+   "players": 53,
+   "matched": {
+    "sleeper": 52,
+    "espn": 36,
+    "fantasypros": 23,
+    "cbs": 27,
+    "numberfire": 41,
+    "dff": 0,
+    "props": 0
+   }
+  },
+  {
+   "id": 157857,
+   "name": "CHI @ MIA",
+   "start": "2026-12-13T13:00",
+   "games": 1,
+   "featured": false,
+   "type": "showdown",
+   "players": 54,
+   "matched": {
+    "sleeper": 54,
+    "espn": 40,
+    "fantasypros": 26,
+    "cbs": 27,
+    "numberfire": 31,
+    "dff": 0,
+    "props": 0
+   }
+  },
+  {
+   "id": 157858,
+   "name": "IND @ PHI",
+   "start": "2026-12-13T13:00",
+   "games": 1,
+   "featured": false,
+   "type": "showdown",
+   "players": 55,
+   "matched": {
+    "sleeper": 54,
+    "espn": 39,
+    "fantasypros": 22,
+    "cbs": 29,
+    "numberfire": 30,
+    "dff": 0,
+    "props": 0
+   }
+  },
+  {
+   "id": 157859,
+   "name": "HOU @ WAS",
+   "start": "2026-12-13T13:00",
+   "games": 1,
+   "featured": false,
+   "type": "showdown",
+   "players": 57,
+   "matched": {
+    "sleeper": 56,
+    "espn": 43,
+    "fantasypros": 30,
+    "cbs": 32,
+    "numberfire": 37,
+    "dff": 0,
+    "props": 0
+   }
+  },
+  {
+   "id": 157860,
+   "name": "TEN @ DET",
+   "start": "2026-12-13T13:00",
+   "games": 1,
+   "featured": false,
+   "type": "showdown",
+   "players": 52,
+   "matched": {
+    "sleeper": 52,
+    "espn": 34,
+    "fantasypros": 24,
+    "cbs": 23,
+    "numberfire": 34,
+    "dff": 0,
+    "props": 8
+   }
+  },
+  {
+   "id": 157861,
+   "name": "ATL @ CLE",
+   "start": "2026-12-13T13:00",
+   "games": 1,
+   "featured": false,
+   "type": "showdown",
+   "players": 50,
+   "matched": {
+    "sleeper": 50,
+    "espn": 39,
+    "fantasypros": 22,
+    "cbs": 26,
+    "numberfire": 33,
+    "dff": 0,
+    "props": 0
+   }
+  },
+  {
+   "id": 157862,
+   "name": "TB @ BAL",
+   "start": "2026-12-13T13:00",
+   "games": 1,
+   "featured": false,
+   "type": "showdown",
+   "players": 54,
+   "matched": {
+    "sleeper": 53,
+    "espn": 40,
+    "fantasypros": 25,
+    "cbs": 30,
+    "numberfire": 35,
+    "dff": 0,
+    "props": 0
+   }
+  },
+  {
+   "id": 157863,
+   "name": "KC @ CIN",
+   "start": "2026-12-13T13:00",
+   "games": 1,
+   "featured": true,
+   "type": "showdown",
+   "players": 58,
+   "matched": {
+    "sleeper": 56,
+    "espn": 39,
+    "fantasypros": 28,
+    "cbs": 29,
+    "numberfire": 38,
+    "dff": 0,
+    "props": 17
    }
   }
  ]

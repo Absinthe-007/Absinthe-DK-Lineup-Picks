@@ -1,0 +1,3250 @@
+{
+ "week": 13,
+ "graded": "2026-12-08T23:38+00:00",
+ "slates": [
+  {
+   "id": 157298,
+   "name": "Main",
+   "type": "classic",
+   "maxProjLineup": {
+    "proj": 140.4,
+    "actual": 97.2,
+    "players": [
+     "Jahmyr Gibbs",
+     "Bijan Robinson",
+     "DeVonta Smith",
+     "Tony Pollard",
+     "Spencer Rattler",
+     "Sam LaPorta",
+     "Malachi Fields",
+     "Vikings",
+     "Brandin Cooks"
+    ]
+   },
+   "optimalLineup": {
+    "actual": 260.6,
+    "players": [
+     "Brock Purdy $6900",
+     "Justin Jefferson $8100",
+     "Tyler Allgeier $5200",
+     "Carnell Tate $6000",
+     "Isaiah Likely $5600",
+     "Rome Odunze $5200",
+     "Pat Bryant $3900",
+     "Browns $2600",
+     "Saquon Barkley $5600"
+    ]
+   },
+   "mustPlays": [
+    {
+     "name": "Christian McCaffrey",
+     "salary": 8800,
+     "proj": 21.5,
+     "actual": 24.8,
+     "value_x": 2.82
+    },
+    {
+     "name": "Brock Purdy",
+     "salary": 6900,
+     "proj": 21.8,
+     "actual": 32.32,
+     "value_x": 4.68
+    },
+    {
+     "name": "George Kittle",
+     "salary": 6300,
+     "proj": 16.3,
+     "actual": 14.8,
+     "value_x": 2.35
+    }
+   ],
+   "core": [
+    {
+     "name": "D'Andre Swift",
+     "salary": 6400,
+     "proj": 15.38,
+     "actual": 3.5,
+     "value_x": 0.55
+    },
+    {
+     "name": "Rachaad White",
+     "salary": 4900,
+     "proj": 12.0,
+     "actual": 0.0,
+     "value_x": 0.0
+    },
+    {
+     "name": "DeMario Douglas",
+     "salary": 4800,
+     "proj": 8.52,
+     "actual": 12.6,
+     "value_x": 2.62
+    },
+    {
+     "name": "Rome Odunze",
+     "salary": 5200,
+     "proj": 12.88,
+     "actual": 32.9,
+     "value_x": 6.33
+    },
+    {
+     "name": "Jayden Daniels",
+     "salary": 6300,
+     "proj": 19.3,
+     "actual": 0.4,
+     "value_x": 0.06
+    },
+    {
+     "name": "Drake Maye",
+     "salary": 4000,
+     "proj": 0.0,
+     "actual": null,
+     "value_x": 0.0
+    },
+    {
+     "name": "Caleb Williams",
+     "salary": 6600,
+     "proj": 19.15,
+     "actual": 21.16,
+     "value_x": 3.21
+    },
+    {
+     "name": "Colston Loveland",
+     "salary": 5000,
+     "proj": 0.0,
+     "actual": null,
+     "value_x": 0.0
+    },
+    {
+     "name": "Bears",
+     "salary": 2800,
+     "proj": 6.81,
+     "actual": 12.0,
+     "value_x": 4.29
+    }
+   ],
+   "sleepers": [
+    {
+     "name": "Brandin Cooks",
+     "salary": 3000,
+     "proj": 7.8,
+     "actual": 0.0,
+     "value_x": 0.0
+    },
+    {
+     "name": "Corey Kiner",
+     "salary": 4700,
+     "proj": 4.87,
+     "actual": 1.6,
+     "value_x": 0.34
+    },
+    {
+     "name": "Efton Chism III",
+     "salary": 3600,
+     "proj": 4.08,
+     "actual": 0.0,
+     "value_x": 0.0
+    },
+    {
+     "name": "Antonio Williams",
+     "salary": 4800,
+     "proj": 0.0,
+     "actual": null,
+     "value_x": 0.0
+    },
+    {
+     "name": "Jacob Cowing",
+     "salary": 3100,
+     "proj": 5.5,
+     "actual": 0.0,
+     "value_x": 0.0
+    },
+    {
+     "name": "Austin Ekeler",
+     "salary": 4100,
+     "proj": 6.5,
+     "actual": 5.2,
+     "value_x": 1.27
+    },
+    {
+     "name": "Kyle Williams",
+     "salary": 3300,
+     "proj": 4.24,
+     "actual": 0.0,
+     "value_x": 0.0
+    },
+    {
+     "name": "Eli Raridon",
+     "salary": 2800,
+     "proj": 5.96,
+     "actual": 14.1,
+     "value_x": 5.04
+    },
+    {
+     "name": "Bears",
+     "salary": 2800,
+     "proj": 6.81,
+     "actual": 12.0,
+     "value_x": 4.29
+    },
+    {
+     "name": "Patriots",
+     "salary": 2100,
+     "proj": 4.72,
+     "actual": 2.0,
+     "value_x": 0.95
+    }
+   ],
+   "fades": [
+    {
+     "name": "Stefon Diggs",
+     "salary": 6100,
+     "proj": 8.5,
+     "actual": 6.0,
+     "value_x": 0.98
+    },
+    {
+     "name": "Mike Evans",
+     "salary": 5800,
+     "proj": 13.0,
+     "actual": 9.4,
+     "value_x": 1.62
+    },
+    {
+     "name": "Rhamondre Stevenson",
+     "salary": 6200,
+     "proj": 13.06,
+     "actual": 15.6,
+     "value_x": 2.52
+    },
+    {
+     "name": "TreVeyon Henderson",
+     "salary": 4000,
+     "proj": 0.0,
+     "actual": 0.0,
+     "value_x": 0.0
+    },
+    {
+     "name": "Romeo Doubs",
+     "salary": 4300,
+     "proj": 1.55,
+     "actual": 3.9,
+     "value_x": 0.91
+    },
+    {
+     "name": "Commanders",
+     "salary": 3500,
+     "proj": 5.65,
+     "actual": 1.0,
+     "value_x": 0.29
+    }
+   ],
+   "boomPlayers": [
+    {
+     "name": "Reggie Virgil",
+     "pos": "WR",
+     "team": "ARI",
+     "salary": 3000,
+     "proj": 2.11,
+     "actual": 28.4,
+     "value_x": 9.47
+    },
+    {
+     "name": "Pat Bryant",
+     "pos": "WR",
+     "team": "DEN",
+     "salary": 3900,
+     "proj": 7.77,
+     "actual": 34.5,
+     "value_x": 8.85
+    },
+    {
+     "name": "Harrison Wallace III",
+     "pos": "WR",
+     "team": "ARI",
+     "salary": 3300,
+     "proj": 5.81,
+     "actual": 24.4,
+     "value_x": 7.39
+    },
+    {
+     "name": "Kedon Slovis",
+     "pos": "QB",
+     "team": "ARI",
+     "salary": 4100,
+     "proj": 10.29,
+     "actual": 26.36,
+     "value_x": 6.43
+    },
+    {
+     "name": "Rome Odunze",
+     "pos": "WR",
+     "team": "CHI",
+     "salary": 5200,
+     "proj": 12.88,
+     "actual": 32.9,
+     "value_x": 6.33
+    },
+    {
+     "name": "Carnell Tate",
+     "pos": "WR",
+     "team": "TEN",
+     "salary": 6000,
+     "proj": 13.02,
+     "actual": 33.7,
+     "value_x": 5.62
+    },
+    {
+     "name": "Darnell Mooney",
+     "pos": "WR",
+     "team": "NYG",
+     "salary": 3000,
+     "proj": 2.66,
+     "actual": 16.6,
+     "value_x": 5.53
+    },
+    {
+     "name": "Justin Jefferson",
+     "pos": "WR",
+     "team": "MIN",
+     "salary": 8100,
+     "proj": 18.51,
+     "actual": 43.9,
+     "value_x": 5.42
+    },
+    {
+     "name": "Keenan Allen",
+     "pos": "WR",
+     "team": "SF",
+     "salary": 4300,
+     "proj": 8.76,
+     "actual": 22.9,
+     "value_x": 5.33
+    },
+    {
+     "name": "Marcus Mariota",
+     "pos": "QB",
+     "team": "WAS",
+     "salary": 4000,
+     "proj": 0.0,
+     "actual": 20.5,
+     "value_x": 5.12
+    },
+    {
+     "name": "Eli Raridon",
+     "pos": "TE",
+     "team": "NE",
+     "salary": 2800,
+     "proj": 5.96,
+     "actual": 14.1,
+     "value_x": 5.04
+    },
+    {
+     "name": "Browns",
+     "pos": "DST",
+     "team": "CLE",
+     "salary": 2600,
+     "proj": 5.5,
+     "actual": 13.0,
+     "value_x": 5.0
+    },
+    {
+     "name": "Saquon Barkley",
+     "pos": "RB",
+     "team": "PHI",
+     "salary": 5600,
+     "proj": 4.43,
+     "actual": 26.8,
+     "value_x": 4.79
+    },
+    {
+     "name": "Tyler Allgeier",
+     "pos": "RB",
+     "team": "ARI",
+     "salary": 5200,
+     "proj": 13.28,
+     "actual": 24.8,
+     "value_x": 4.77
+    },
+    {
+     "name": "Brock Purdy",
+     "pos": "QB",
+     "team": "SF",
+     "salary": 6900,
+     "proj": 21.8,
+     "actual": 32.32,
+     "value_x": 4.68
+    },
+    {
+     "name": "Shedeur Sanders",
+     "pos": "QB",
+     "team": "CLE",
+     "salary": 4900,
+     "proj": 12.97,
+     "actual": 22.86,
+     "value_x": 4.67
+    },
+    {
+     "name": "Jordan Love",
+     "pos": "QB",
+     "team": "GB",
+     "salary": 6000,
+     "proj": 19.14,
+     "actual": 27.76,
+     "value_x": 4.63
+    },
+    {
+     "name": "Cam Ward",
+     "pos": "QB",
+     "team": "TEN",
+     "salary": 5700,
+     "proj": 14.68,
+     "actual": 26.1,
+     "value_x": 4.58
+    },
+    {
+     "name": "Tommy DeVito",
+     "pos": "QB",
+     "team": "NE",
+     "salary": 4800,
+     "proj": 12.31,
+     "actual": 21.7,
+     "value_x": 4.52
+    },
+    {
+     "name": "Kirk Cousins",
+     "pos": "QB",
+     "team": "MIN",
+     "salary": 5800,
+     "proj": 16.86,
+     "actual": 25.68,
+     "value_x": 4.43
+    }
+   ]
+  },
+  {
+   "id": 157397,
+   "name": "Thu-Mon",
+   "type": "classic",
+   "maxProjLineup": {
+    "proj": 140.7,
+    "actual": 123.9,
+    "players": [
+     "Jahmyr Gibbs",
+     "Bijan Robinson",
+     "Bucky Irving",
+     "Drake London",
+     "Joe Milton III",
+     "Vikings",
+     "AJ Barner",
+     "Brandin Cooks",
+     "Jerry Jeudy"
+    ]
+   },
+   "optimalLineup": {
+    "actual": 265.3,
+    "players": [
+     "Brock Purdy $6900",
+     "Justin Jefferson $8100",
+     "Zach Charbonnet $5700",
+     "Carnell Tate $6000",
+     "Rome Odunze $5200",
+     "Isaiah Likely $5600",
+     "Pat Bryant $3900",
+     "Browns $2600",
+     "Saquon Barkley $5600"
+    ]
+   },
+   "mustPlays": [
+    {
+     "name": "Christian McCaffrey",
+     "salary": 8800,
+     "proj": 21.5,
+     "actual": 24.8,
+     "value_x": 2.82
+    },
+    {
+     "name": "Brock Purdy",
+     "salary": 6900,
+     "proj": 21.8,
+     "actual": 32.32,
+     "value_x": 4.68
+    },
+    {
+     "name": "George Kittle",
+     "salary": 6300,
+     "proj": 16.3,
+     "actual": 14.8,
+     "value_x": 2.35
+    }
+   ],
+   "core": [
+    {
+     "name": "D'Andre Swift",
+     "salary": 6400,
+     "proj": 15.56,
+     "actual": 3.5,
+     "value_x": 0.55
+    },
+    {
+     "name": "Rachaad White",
+     "salary": 4900,
+     "proj": 12.0,
+     "actual": 0.0,
+     "value_x": 0.0
+    },
+    {
+     "name": "DeMario Douglas",
+     "salary": 4800,
+     "proj": 8.93,
+     "actual": 12.6,
+     "value_x": 2.62
+    },
+    {
+     "name": "Rome Odunze",
+     "salary": 5200,
+     "proj": 13.12,
+     "actual": 32.9,
+     "value_x": 6.33
+    },
+    {
+     "name": "Jayden Daniels",
+     "salary": 6300,
+     "proj": 19.3,
+     "actual": 0.4,
+     "value_x": 0.06
+    },
+    {
+     "name": "Drake Maye",
+     "salary": 4000,
+     "proj": 0.0,
+     "actual": null,
+     "value_x": 0.0
+    },
+    {
+     "name": "Caleb Williams",
+     "salary": 6600,
+     "proj": 19.65,
+     "actual": 21.16,
+     "value_x": 3.21
+    },
+    {
+     "name": "Colston Loveland",
+     "salary": 5000,
+     "proj": 0.0,
+     "actual": null,
+     "value_x": 0.0
+    },
+    {
+     "name": "Bears",
+     "salary": 2800,
+     "proj": 6.67,
+     "actual": 12.0,
+     "value_x": 4.29
+    }
+   ],
+   "sleepers": [
+    {
+     "name": "Brandin Cooks",
+     "salary": 3000,
+     "proj": 7.8,
+     "actual": 0.0,
+     "value_x": 0.0
+    },
+    {
+     "name": "Corey Kiner",
+     "salary": 4700,
+     "proj": 4.65,
+     "actual": 1.6,
+     "value_x": 0.34
+    },
+    {
+     "name": "Efton Chism III",
+     "salary": 3600,
+     "proj": 4.88,
+     "actual": 0.0,
+     "value_x": 0.0
+    },
+    {
+     "name": "Antonio Williams",
+     "salary": 4800,
+     "proj": 0.0,
+     "actual": null,
+     "value_x": 0.0
+    },
+    {
+     "name": "Jacob Cowing",
+     "salary": 3100,
+     "proj": 5.5,
+     "actual": 0.0,
+     "value_x": 0.0
+    },
+    {
+     "name": "Austin Ekeler",
+     "salary": 4100,
+     "proj": 6.5,
+     "actual": 5.2,
+     "value_x": 1.27
+    },
+    {
+     "name": "Kyle Williams",
+     "salary": 3300,
+     "proj": 4.62,
+     "actual": 0.0,
+     "value_x": 0.0
+    },
+    {
+     "name": "Eli Raridon",
+     "salary": 2800,
+     "proj": 6.08,
+     "actual": 14.1,
+     "value_x": 5.04
+    },
+    {
+     "name": "Bears",
+     "salary": 2800,
+     "proj": 6.67,
+     "actual": 12.0,
+     "value_x": 4.29
+    },
+    {
+     "name": "Patriots",
+     "salary": 2100,
+     "proj": 4.87,
+     "actual": 2.0,
+     "value_x": 0.95
+    }
+   ],
+   "fades": [
+    {
+     "name": "Stefon Diggs",
+     "salary": 6100,
+     "proj": 8.5,
+     "actual": 6.0,
+     "value_x": 0.98
+    },
+    {
+     "name": "Mike Evans",
+     "salary": 5800,
+     "proj": 13.0,
+     "actual": 9.4,
+     "value_x": 1.62
+    },
+    {
+     "name": "Rhamondre Stevenson",
+     "salary": 6200,
+     "proj": 12.88,
+     "actual": 15.6,
+     "value_x": 2.52
+    },
+    {
+     "name": "TreVeyon Henderson",
+     "salary": 4000,
+     "proj": 0.0,
+     "actual": 0.0,
+     "value_x": 0.0
+    },
+    {
+     "name": "Romeo Doubs",
+     "salary": 4300,
+     "proj": 0.0,
+     "actual": 3.9,
+     "value_x": 0.91
+    },
+    {
+     "name": "Commanders",
+     "salary": 3500,
+     "proj": 5.5,
+     "actual": 1.0,
+     "value_x": 0.29
+    }
+   ],
+   "boomPlayers": [
+    {
+     "name": "Reggie Virgil",
+     "pos": "WR",
+     "team": "ARI",
+     "salary": 3000,
+     "proj": 3.32,
+     "actual": 28.4,
+     "value_x": 9.47
+    },
+    {
+     "name": "Pat Bryant",
+     "pos": "WR",
+     "team": "DEN",
+     "salary": 3900,
+     "proj": 7.74,
+     "actual": 34.5,
+     "value_x": 8.85
+    },
+    {
+     "name": "Harrison Wallace III",
+     "pos": "WR",
+     "team": "ARI",
+     "salary": 3300,
+     "proj": 5.93,
+     "actual": 24.4,
+     "value_x": 7.39
+    },
+    {
+     "name": "Kedon Slovis",
+     "pos": "QB",
+     "team": "ARI",
+     "salary": 4100,
+     "proj": 10.37,
+     "actual": 26.36,
+     "value_x": 6.43
+    },
+    {
+     "name": "Rome Odunze",
+     "pos": "WR",
+     "team": "CHI",
+     "salary": 5200,
+     "proj": 13.12,
+     "actual": 32.9,
+     "value_x": 6.33
+    },
+    {
+     "name": "Carnell Tate",
+     "pos": "WR",
+     "team": "TEN",
+     "salary": 6000,
+     "proj": 13.27,
+     "actual": 33.7,
+     "value_x": 5.62
+    },
+    {
+     "name": "Darnell Mooney",
+     "pos": "WR",
+     "team": "NYG",
+     "salary": 3000,
+     "proj": 2.17,
+     "actual": 16.6,
+     "value_x": 5.53
+    },
+    {
+     "name": "Justin Jefferson",
+     "pos": "WR",
+     "team": "MIN",
+     "salary": 8100,
+     "proj": 18.98,
+     "actual": 43.9,
+     "value_x": 5.42
+    },
+    {
+     "name": "Keenan Allen",
+     "pos": "WR",
+     "team": "SF",
+     "salary": 4300,
+     "proj": 8.05,
+     "actual": 22.9,
+     "value_x": 5.33
+    },
+    {
+     "name": "Zach Charbonnet",
+     "pos": "RB",
+     "team": "SEA",
+     "salary": 5700,
+     "proj": 14.53,
+     "actual": 29.5,
+     "value_x": 5.18
+    },
+    {
+     "name": "Marcus Mariota",
+     "pos": "QB",
+     "team": "WAS",
+     "salary": 4000,
+     "proj": 0.0,
+     "actual": 20.5,
+     "value_x": 5.12
+    },
+    {
+     "name": "Eli Raridon",
+     "pos": "TE",
+     "team": "NE",
+     "salary": 2800,
+     "proj": 6.08,
+     "actual": 14.1,
+     "value_x": 5.04
+    },
+    {
+     "name": "AJ Barner",
+     "pos": "TE",
+     "team": "SEA",
+     "salary": 3300,
+     "proj": 8.08,
+     "actual": 16.6,
+     "value_x": 5.03
+    },
+    {
+     "name": "Browns",
+     "pos": "DST",
+     "team": "CLE",
+     "salary": 2600,
+     "proj": 5.47,
+     "actual": 13.0,
+     "value_x": 5.0
+    },
+    {
+     "name": "Saquon Barkley",
+     "pos": "RB",
+     "team": "PHI",
+     "salary": 5600,
+     "proj": 4.93,
+     "actual": 26.8,
+     "value_x": 4.79
+    },
+    {
+     "name": "Tyler Allgeier",
+     "pos": "RB",
+     "team": "ARI",
+     "salary": 5200,
+     "proj": 13.2,
+     "actual": 24.8,
+     "value_x": 4.77
+    },
+    {
+     "name": "Brock Purdy",
+     "pos": "QB",
+     "team": "SF",
+     "salary": 6900,
+     "proj": 21.8,
+     "actual": 32.32,
+     "value_x": 4.68
+    },
+    {
+     "name": "Shedeur Sanders",
+     "pos": "QB",
+     "team": "CLE",
+     "salary": 4900,
+     "proj": 13.52,
+     "actual": 22.86,
+     "value_x": 4.67
+    },
+    {
+     "name": "Jordan Love",
+     "pos": "QB",
+     "team": "GB",
+     "salary": 6000,
+     "proj": 19.11,
+     "actual": 27.76,
+     "value_x": 4.63
+    },
+    {
+     "name": "Cam Ward",
+     "pos": "QB",
+     "team": "TEN",
+     "salary": 5700,
+     "proj": 15.89,
+     "actual": 26.1,
+     "value_x": 4.58
+    }
+   ]
+  },
+  {
+   "id": 157398,
+   "name": "Early Only",
+   "type": "classic",
+   "maxProjLineup": {
+    "proj": 139.5,
+    "actual": 109.1,
+    "players": [
+     "Jahmyr Gibbs",
+     "Bijan Robinson",
+     "Bucky Irving",
+     "Drake London",
+     "Spencer Rattler",
+     "Sam LaPorta",
+     "Malachi Fields",
+     "Brandin Cooks",
+     "Saints"
+    ]
+   },
+   "optimalLineup": {
+    "actual": 216.5,
+    "players": [
+     "Brock Purdy $6900",
+     "Bucky Irving $7600",
+     "Matthew Golden $7000",
+     "Carnell Tate $6000",
+     "Isaiah Likely $5600",
+     "Rome Odunze $5200",
+     "Keenan Allen $4300",
+     "Browns $2600",
+     "Audric Estime $4200"
+    ]
+   },
+   "mustPlays": [
+    {
+     "name": "Christian McCaffrey",
+     "salary": 8800,
+     "proj": 21.5,
+     "actual": 24.8,
+     "value_x": 2.82
+    },
+    {
+     "name": "Brock Purdy",
+     "salary": 6900,
+     "proj": 21.8,
+     "actual": 32.32,
+     "value_x": 4.68
+    },
+    {
+     "name": "George Kittle",
+     "salary": 6300,
+     "proj": 16.3,
+     "actual": 14.8,
+     "value_x": 2.35
+    }
+   ],
+   "core": [
+    {
+     "name": "D'Andre Swift",
+     "salary": 6400,
+     "proj": 15.39,
+     "actual": 3.5,
+     "value_x": 0.55
+    },
+    {
+     "name": "Rachaad White",
+     "salary": 4900,
+     "proj": 12.0,
+     "actual": 0.0,
+     "value_x": 0.0
+    },
+    {
+     "name": "Rome Odunze",
+     "salary": 5200,
+     "proj": 12.88,
+     "actual": 32.9,
+     "value_x": 6.33
+    },
+    {
+     "name": "Jayden Daniels",
+     "salary": 6300,
+     "proj": 19.3,
+     "actual": 0.4,
+     "value_x": 0.06
+    },
+    {
+     "name": "Caleb Williams",
+     "salary": 6600,
+     "proj": 19.15,
+     "actual": 21.16,
+     "value_x": 3.21
+    },
+    {
+     "name": "Colston Loveland",
+     "salary": 5000,
+     "proj": 0.0,
+     "actual": null,
+     "value_x": 0.0
+    },
+    {
+     "name": "Bears",
+     "salary": 2800,
+     "proj": 6.81,
+     "actual": 12.0,
+     "value_x": 4.29
+    }
+   ],
+   "sleepers": [
+    {
+     "name": "Brandin Cooks",
+     "salary": 3000,
+     "proj": 7.8,
+     "actual": 0.0,
+     "value_x": 0.0
+    },
+    {
+     "name": "Antonio Williams",
+     "salary": 4800,
+     "proj": 0.0,
+     "actual": null,
+     "value_x": 0.0
+    },
+    {
+     "name": "Jacob Cowing",
+     "salary": 3100,
+     "proj": 5.5,
+     "actual": 0.0,
+     "value_x": 0.0
+    },
+    {
+     "name": "Austin Ekeler",
+     "salary": 4100,
+     "proj": 6.5,
+     "actual": 5.2,
+     "value_x": 1.27
+    },
+    {
+     "name": "Bears",
+     "salary": 2800,
+     "proj": 6.81,
+     "actual": 12.0,
+     "value_x": 4.29
+    }
+   ],
+   "fades": [
+    {
+     "name": "Stefon Diggs",
+     "salary": 6100,
+     "proj": 8.5,
+     "actual": 6.0,
+     "value_x": 0.98
+    },
+    {
+     "name": "Mike Evans",
+     "salary": 5800,
+     "proj": 13.0,
+     "actual": 9.4,
+     "value_x": 1.62
+    },
+    {
+     "name": "Commanders",
+     "salary": 3500,
+     "proj": 5.64,
+     "actual": 1.0,
+     "value_x": 0.29
+    }
+   ],
+   "boomPlayers": [
+    {
+     "name": "Rome Odunze",
+     "pos": "WR",
+     "team": "CHI",
+     "salary": 5200,
+     "proj": 12.88,
+     "actual": 32.9,
+     "value_x": 6.33
+    },
+    {
+     "name": "Carnell Tate",
+     "pos": "WR",
+     "team": "TEN",
+     "salary": 6000,
+     "proj": 13.02,
+     "actual": 33.7,
+     "value_x": 5.62
+    },
+    {
+     "name": "Darnell Mooney",
+     "pos": "WR",
+     "team": "NYG",
+     "salary": 3000,
+     "proj": 2.66,
+     "actual": 16.6,
+     "value_x": 5.53
+    },
+    {
+     "name": "Keenan Allen",
+     "pos": "WR",
+     "team": "SF",
+     "salary": 4300,
+     "proj": 8.76,
+     "actual": 22.9,
+     "value_x": 5.33
+    },
+    {
+     "name": "Marcus Mariota",
+     "pos": "QB",
+     "team": "WAS",
+     "salary": 4000,
+     "proj": 0.0,
+     "actual": 20.5,
+     "value_x": 5.12
+    },
+    {
+     "name": "Browns",
+     "pos": "DST",
+     "team": "CLE",
+     "salary": 2600,
+     "proj": 5.5,
+     "actual": 13.0,
+     "value_x": 5.0
+    },
+    {
+     "name": "Brock Purdy",
+     "pos": "QB",
+     "team": "SF",
+     "salary": 6900,
+     "proj": 21.8,
+     "actual": 32.32,
+     "value_x": 4.68
+    },
+    {
+     "name": "Shedeur Sanders",
+     "pos": "QB",
+     "team": "CLE",
+     "salary": 4900,
+     "proj": 12.98,
+     "actual": 22.86,
+     "value_x": 4.67
+    },
+    {
+     "name": "Jordan Love",
+     "pos": "QB",
+     "team": "GB",
+     "salary": 6000,
+     "proj": 19.14,
+     "actual": 27.76,
+     "value_x": 4.63
+    },
+    {
+     "name": "Cam Ward",
+     "pos": "QB",
+     "team": "TEN",
+     "salary": 5700,
+     "proj": 14.68,
+     "actual": 26.1,
+     "value_x": 4.58
+    },
+    {
+     "name": "Bears",
+     "pos": "DST",
+     "team": "CHI",
+     "salary": 2800,
+     "proj": 6.81,
+     "actual": 12.0,
+     "value_x": 4.29
+    },
+    {
+     "name": "Matthew Golden",
+     "pos": "WR",
+     "team": "GB",
+     "salary": 7000,
+     "proj": 16.98,
+     "actual": 28.6,
+     "value_x": 4.09
+    },
+    {
+     "name": "Baker Mayfield",
+     "pos": "QB",
+     "team": "TB",
+     "salary": 5000,
+     "proj": 6.17,
+     "actual": 20.36,
+     "value_x": 4.07
+    },
+    {
+     "name": "Ladd McConkey",
+     "pos": "WR",
+     "team": "LAC",
+     "salary": 5000,
+     "proj": 10.83,
+     "actual": 20.2,
+     "value_x": 4.04
+    },
+    {
+     "name": "Ja'Marr Chase",
+     "pos": "WR",
+     "team": "CIN",
+     "salary": 8600,
+     "proj": 19.0,
+     "actual": 32.2,
+     "value_x": 3.74
+    },
+    {
+     "name": "Drake London",
+     "pos": "WR",
+     "team": "ATL",
+     "salary": 6500,
+     "proj": 17.3,
+     "actual": 22.8,
+     "value_x": 3.51
+    },
+    {
+     "name": "Caleb Williams",
+     "pos": "QB",
+     "team": "CHI",
+     "salary": 6600,
+     "proj": 19.15,
+     "actual": 21.16,
+     "value_x": 3.21
+    },
+    {
+     "name": "Christian Watson",
+     "pos": "WR",
+     "team": "GB",
+     "salary": 7500,
+     "proj": 16.13,
+     "actual": 23.3,
+     "value_x": 3.11
+    },
+    {
+     "name": "Christian McCaffrey",
+     "pos": "RB",
+     "team": "SF",
+     "salary": 8800,
+     "proj": 21.5,
+     "actual": 24.8,
+     "value_x": 2.82
+    },
+    {
+     "name": "Bucky Irving",
+     "pos": "RB",
+     "team": "TB",
+     "salary": 7600,
+     "proj": 21.45,
+     "actual": 20.8,
+     "value_x": 2.74
+    }
+   ]
+  },
+  {
+   "id": 157399,
+   "name": "Sun-Mon",
+   "type": "classic",
+   "maxProjLineup": {
+    "proj": 140.9,
+    "actual": 111.7,
+    "players": [
+     "Jahmyr Gibbs",
+     "Jaxon Smith-Njigba",
+     "Bijan Robinson",
+     "DeVonta Smith",
+     "Spencer Rattler",
+     "AJ Barner",
+     "Brandin Cooks",
+     "Steelers",
+     "Eli Raridon"
+    ]
+   },
+   "optimalLineup": {
+    "actual": 265.3,
+    "players": [
+     "Brock Purdy $6900",
+     "Justin Jefferson $8100",
+     "Zach Charbonnet $5700",
+     "Carnell Tate $6000",
+     "Isaiah Likely $5600",
+     "Rome Odunze $5200",
+     "Pat Bryant $3900",
+     "Browns $2600",
+     "Saquon Barkley $5600"
+    ]
+   },
+   "mustPlays": [
+    {
+     "name": "Christian McCaffrey",
+     "salary": 8800,
+     "proj": 21.5,
+     "actual": 24.8,
+     "value_x": 2.82
+    },
+    {
+     "name": "Brock Purdy",
+     "salary": 6900,
+     "proj": 21.8,
+     "actual": 32.32,
+     "value_x": 4.68
+    },
+    {
+     "name": "George Kittle",
+     "salary": 6300,
+     "proj": 16.3,
+     "actual": 14.8,
+     "value_x": 2.35
+    }
+   ],
+   "core": [
+    {
+     "name": "D'Andre Swift",
+     "salary": 6400,
+     "proj": 15.39,
+     "actual": 3.5,
+     "value_x": 0.55
+    },
+    {
+     "name": "Rachaad White",
+     "salary": 4900,
+     "proj": 12.0,
+     "actual": 0.0,
+     "value_x": 0.0
+    },
+    {
+     "name": "DeMario Douglas",
+     "salary": 4800,
+     "proj": 8.52,
+     "actual": 12.6,
+     "value_x": 2.62
+    },
+    {
+     "name": "Rome Odunze",
+     "salary": 5200,
+     "proj": 12.88,
+     "actual": 32.9,
+     "value_x": 6.33
+    },
+    {
+     "name": "Jayden Daniels",
+     "salary": 6300,
+     "proj": 19.3,
+     "actual": 0.4,
+     "value_x": 0.06
+    },
+    {
+     "name": "Drake Maye",
+     "salary": 4000,
+     "proj": 0.0,
+     "actual": null,
+     "value_x": 0.0
+    },
+    {
+     "name": "Caleb Williams",
+     "salary": 6600,
+     "proj": 19.15,
+     "actual": 21.16,
+     "value_x": 3.21
+    },
+    {
+     "name": "Colston Loveland",
+     "salary": 5000,
+     "proj": 0.0,
+     "actual": null,
+     "value_x": 0.0
+    },
+    {
+     "name": "Bears",
+     "salary": 2800,
+     "proj": 6.81,
+     "actual": 12.0,
+     "value_x": 4.29
+    }
+   ],
+   "sleepers": [
+    {
+     "name": "Brandin Cooks",
+     "salary": 3000,
+     "proj": 7.8,
+     "actual": 0.0,
+     "value_x": 0.0
+    },
+    {
+     "name": "Corey Kiner",
+     "salary": 4700,
+     "proj": 4.87,
+     "actual": 1.6,
+     "value_x": 0.34
+    },
+    {
+     "name": "Efton Chism III",
+     "salary": 3600,
+     "proj": 4.08,
+     "actual": 0.0,
+     "value_x": 0.0
+    },
+    {
+     "name": "Antonio Williams",
+     "salary": 4800,
+     "proj": 0.0,
+     "actual": null,
+     "value_x": 0.0
+    },
+    {
+     "name": "Jacob Cowing",
+     "salary": 3100,
+     "proj": 5.5,
+     "actual": 0.0,
+     "value_x": 0.0
+    },
+    {
+     "name": "Austin Ekeler",
+     "salary": 4100,
+     "proj": 6.5,
+     "actual": 5.2,
+     "value_x": 1.27
+    },
+    {
+     "name": "Kyle Williams",
+     "salary": 3300,
+     "proj": 4.25,
+     "actual": 0.0,
+     "value_x": 0.0
+    },
+    {
+     "name": "Eli Raridon",
+     "salary": 2800,
+     "proj": 5.96,
+     "actual": 14.1,
+     "value_x": 5.04
+    },
+    {
+     "name": "Bears",
+     "salary": 2800,
+     "proj": 6.81,
+     "actual": 12.0,
+     "value_x": 4.29
+    },
+    {
+     "name": "Patriots",
+     "salary": 2100,
+     "proj": 4.72,
+     "actual": 2.0,
+     "value_x": 0.95
+    }
+   ],
+   "fades": [
+    {
+     "name": "Stefon Diggs",
+     "salary": 6100,
+     "proj": 8.5,
+     "actual": 6.0,
+     "value_x": 0.98
+    },
+    {
+     "name": "Mike Evans",
+     "salary": 5800,
+     "proj": 13.0,
+     "actual": 9.4,
+     "value_x": 1.62
+    },
+    {
+     "name": "Rhamondre Stevenson",
+     "salary": 6200,
+     "proj": 13.05,
+     "actual": 15.6,
+     "value_x": 2.52
+    },
+    {
+     "name": "TreVeyon Henderson",
+     "salary": 4000,
+     "proj": 0.0,
+     "actual": 0.0,
+     "value_x": 0.0
+    },
+    {
+     "name": "Romeo Doubs",
+     "salary": 4300,
+     "proj": 1.55,
+     "actual": 3.9,
+     "value_x": 0.91
+    },
+    {
+     "name": "Commanders",
+     "salary": 3500,
+     "proj": 5.64,
+     "actual": 1.0,
+     "value_x": 0.29
+    }
+   ],
+   "boomPlayers": [
+    {
+     "name": "Reggie Virgil",
+     "pos": "WR",
+     "team": "ARI",
+     "salary": 3000,
+     "proj": 2.12,
+     "actual": 28.4,
+     "value_x": 9.47
+    },
+    {
+     "name": "Pat Bryant",
+     "pos": "WR",
+     "team": "DEN",
+     "salary": 3900,
+     "proj": 7.77,
+     "actual": 34.5,
+     "value_x": 8.85
+    },
+    {
+     "name": "Harrison Wallace III",
+     "pos": "WR",
+     "team": "ARI",
+     "salary": 3300,
+     "proj": 5.82,
+     "actual": 24.4,
+     "value_x": 7.39
+    },
+    {
+     "name": "Kedon Slovis",
+     "pos": "QB",
+     "team": "ARI",
+     "salary": 4100,
+     "proj": 10.28,
+     "actual": 26.36,
+     "value_x": 6.43
+    },
+    {
+     "name": "Rome Odunze",
+     "pos": "WR",
+     "team": "CHI",
+     "salary": 5200,
+     "proj": 12.88,
+     "actual": 32.9,
+     "value_x": 6.33
+    },
+    {
+     "name": "Carnell Tate",
+     "pos": "WR",
+     "team": "TEN",
+     "salary": 6000,
+     "proj": 13.02,
+     "actual": 33.7,
+     "value_x": 5.62
+    },
+    {
+     "name": "Darnell Mooney",
+     "pos": "WR",
+     "team": "NYG",
+     "salary": 3000,
+     "proj": 2.66,
+     "actual": 16.6,
+     "value_x": 5.53
+    },
+    {
+     "name": "Justin Jefferson",
+     "pos": "WR",
+     "team": "MIN",
+     "salary": 8100,
+     "proj": 18.51,
+     "actual": 43.9,
+     "value_x": 5.42
+    },
+    {
+     "name": "Keenan Allen",
+     "pos": "WR",
+     "team": "SF",
+     "salary": 4300,
+     "proj": 8.76,
+     "actual": 22.9,
+     "value_x": 5.33
+    },
+    {
+     "name": "Zach Charbonnet",
+     "pos": "RB",
+     "team": "SEA",
+     "salary": 5700,
+     "proj": 15.35,
+     "actual": 29.5,
+     "value_x": 5.18
+    },
+    {
+     "name": "Marcus Mariota",
+     "pos": "QB",
+     "team": "WAS",
+     "salary": 4000,
+     "proj": 0.0,
+     "actual": 20.5,
+     "value_x": 5.12
+    },
+    {
+     "name": "Eli Raridon",
+     "pos": "TE",
+     "team": "NE",
+     "salary": 2800,
+     "proj": 5.96,
+     "actual": 14.1,
+     "value_x": 5.04
+    },
+    {
+     "name": "AJ Barner",
+     "pos": "TE",
+     "team": "SEA",
+     "salary": 3300,
+     "proj": 8.15,
+     "actual": 16.6,
+     "value_x": 5.03
+    },
+    {
+     "name": "Browns",
+     "pos": "DST",
+     "team": "CLE",
+     "salary": 2600,
+     "proj": 5.5,
+     "actual": 13.0,
+     "value_x": 5.0
+    },
+    {
+     "name": "Saquon Barkley",
+     "pos": "RB",
+     "team": "PHI",
+     "salary": 5600,
+     "proj": 4.43,
+     "actual": 26.8,
+     "value_x": 4.79
+    },
+    {
+     "name": "Tyler Allgeier",
+     "pos": "RB",
+     "team": "ARI",
+     "salary": 5200,
+     "proj": 13.28,
+     "actual": 24.8,
+     "value_x": 4.77
+    },
+    {
+     "name": "Brock Purdy",
+     "pos": "QB",
+     "team": "SF",
+     "salary": 6900,
+     "proj": 21.8,
+     "actual": 32.32,
+     "value_x": 4.68
+    },
+    {
+     "name": "Shedeur Sanders",
+     "pos": "QB",
+     "team": "CLE",
+     "salary": 4900,
+     "proj": 12.98,
+     "actual": 22.86,
+     "value_x": 4.67
+    },
+    {
+     "name": "Jordan Love",
+     "pos": "QB",
+     "team": "GB",
+     "salary": 6000,
+     "proj": 19.14,
+     "actual": 27.76,
+     "value_x": 4.63
+    },
+    {
+     "name": "Cam Ward",
+     "pos": "QB",
+     "team": "TEN",
+     "salary": 5700,
+     "proj": 14.68,
+     "actual": 26.1,
+     "value_x": 4.58
+    }
+   ]
+  },
+  {
+   "id": 157400,
+   "name": "Afternoon Only",
+   "type": "classic",
+   "maxProjLineup": {
+    "proj": 129.3,
+    "actual": 122.4,
+    "players": [
+     "James Cook III",
+     "DeVonta Smith",
+     "Chuba Hubbard",
+     "Joe Milton III",
+     "Tyler Allgeier",
+     "DJ Moore",
+     "T.J. Hockenson",
+     "Khalil Shakir",
+     "Vikings"
+    ]
+   },
+   "optimalLineup": {
+    "actual": 235.6,
+    "players": [
+     "Justin Jefferson $8100",
+     "Trey McBride $6700",
+     "Tyler Allgeier $5200",
+     "Kedon Slovis $4100",
+     "Eagles $3100",
+     "Pat Bryant $3900",
+     "Harrison Wallace III $3300",
+     "Saquon Barkley $5600",
+     "Reggie Virgil $3000"
+    ]
+   },
+   "mustPlays": [],
+   "core": [
+    {
+     "name": "DeMario Douglas",
+     "salary": 4800,
+     "proj": 8.52,
+     "actual": 12.6,
+     "value_x": 2.62
+    },
+    {
+     "name": "Drake Maye",
+     "salary": 4000,
+     "proj": 0.0,
+     "actual": null,
+     "value_x": 0.0
+    }
+   ],
+   "sleepers": [
+    {
+     "name": "Corey Kiner",
+     "salary": 4700,
+     "proj": 4.87,
+     "actual": 1.6,
+     "value_x": 0.34
+    },
+    {
+     "name": "Efton Chism III",
+     "salary": 3600,
+     "proj": 4.08,
+     "actual": 0.0,
+     "value_x": 0.0
+    },
+    {
+     "name": "Kyle Williams",
+     "salary": 3300,
+     "proj": 4.25,
+     "actual": 0.0,
+     "value_x": 0.0
+    },
+    {
+     "name": "Eli Raridon",
+     "salary": 2800,
+     "proj": 5.96,
+     "actual": 14.1,
+     "value_x": 5.04
+    },
+    {
+     "name": "Patriots",
+     "salary": 2100,
+     "proj": 4.72,
+     "actual": 2.0,
+     "value_x": 0.95
+    }
+   ],
+   "fades": [
+    {
+     "name": "Rhamondre Stevenson",
+     "salary": 6200,
+     "proj": 13.05,
+     "actual": 15.6,
+     "value_x": 2.52
+    },
+    {
+     "name": "TreVeyon Henderson",
+     "salary": 4000,
+     "proj": 0.0,
+     "actual": 0.0,
+     "value_x": 0.0
+    },
+    {
+     "name": "Romeo Doubs",
+     "salary": 4300,
+     "proj": 1.55,
+     "actual": 3.9,
+     "value_x": 0.91
+    }
+   ],
+   "boomPlayers": [
+    {
+     "name": "Reggie Virgil",
+     "pos": "WR",
+     "team": "ARI",
+     "salary": 3000,
+     "proj": 2.12,
+     "actual": 28.4,
+     "value_x": 9.47
+    },
+    {
+     "name": "Pat Bryant",
+     "pos": "WR",
+     "team": "DEN",
+     "salary": 3900,
+     "proj": 7.77,
+     "actual": 34.5,
+     "value_x": 8.85
+    },
+    {
+     "name": "Harrison Wallace III",
+     "pos": "WR",
+     "team": "ARI",
+     "salary": 3300,
+     "proj": 5.82,
+     "actual": 24.4,
+     "value_x": 7.39
+    },
+    {
+     "name": "Kedon Slovis",
+     "pos": "QB",
+     "team": "ARI",
+     "salary": 4100,
+     "proj": 10.28,
+     "actual": 26.36,
+     "value_x": 6.43
+    },
+    {
+     "name": "Justin Jefferson",
+     "pos": "WR",
+     "team": "MIN",
+     "salary": 8100,
+     "proj": 18.51,
+     "actual": 43.9,
+     "value_x": 5.42
+    },
+    {
+     "name": "Eli Raridon",
+     "pos": "TE",
+     "team": "NE",
+     "salary": 2800,
+     "proj": 5.96,
+     "actual": 14.1,
+     "value_x": 5.04
+    },
+    {
+     "name": "Saquon Barkley",
+     "pos": "RB",
+     "team": "PHI",
+     "salary": 5600,
+     "proj": 4.43,
+     "actual": 26.8,
+     "value_x": 4.79
+    },
+    {
+     "name": "Tyler Allgeier",
+     "pos": "RB",
+     "team": "ARI",
+     "salary": 5200,
+     "proj": 13.28,
+     "actual": 24.8,
+     "value_x": 4.77
+    },
+    {
+     "name": "Tommy DeVito",
+     "pos": "QB",
+     "team": "NE",
+     "salary": 4800,
+     "proj": 12.31,
+     "actual": 21.7,
+     "value_x": 4.52
+    },
+    {
+     "name": "Kirk Cousins",
+     "pos": "QB",
+     "team": "MIN",
+     "salary": 5800,
+     "proj": 16.86,
+     "actual": 25.68,
+     "value_x": 4.43
+    },
+    {
+     "name": "Khalil Shakir",
+     "pos": "WR",
+     "team": "BUF",
+     "salary": 4600,
+     "proj": 10.33,
+     "actual": 20.0,
+     "value_x": 4.35
+    },
+    {
+     "name": "Bo Nix",
+     "pos": "QB",
+     "team": "DEN",
+     "salary": 5500,
+     "proj": 16.07,
+     "actual": 22.42,
+     "value_x": 4.08
+    },
+    {
+     "name": "Bryce Young",
+     "pos": "QB",
+     "team": "CAR",
+     "salary": 5600,
+     "proj": 14.84,
+     "actual": 20.2,
+     "value_x": 3.61
+    },
+    {
+     "name": "Tetairoa McMillan",
+     "pos": "WR",
+     "team": "CAR",
+     "salary": 6400,
+     "proj": 13.63,
+     "actual": 22.4,
+     "value_x": 3.5
+    },
+    {
+     "name": "Josh Allen",
+     "pos": "QB",
+     "team": "BUF",
+     "salary": 7200,
+     "proj": 21.77,
+     "actual": 22.68,
+     "value_x": 3.15
+    }
+   ]
+  },
+  {
+   "id": 157401,
+   "name": "Afternoon Turbo",
+   "type": "classic",
+   "maxProjLineup": {
+    "proj": 122.9,
+    "actual": 148.5,
+    "players": [
+     "Josh Allen",
+     "James Cook III",
+     "Justin Jefferson",
+     "Chuba Hubbard",
+     "DJ Moore",
+     "T.J. Hockenson",
+     "Khalil Shakir",
+     "Eli Raridon",
+     "Patriots"
+    ]
+   },
+   "optimalLineup": {
+    "actual": 178.6,
+    "players": [
+     "Justin Jefferson $8100",
+     "Kirk Cousins $5800",
+     "Tetairoa McMillan $6400",
+     "Rhamondre Stevenson $6200",
+     "Aaron Jones Sr. $5700",
+     "Khalil Shakir $4600",
+     "Dalton Kincaid $4400",
+     "Bills $3600",
+     "Eli Raridon $2800"
+    ]
+   },
+   "mustPlays": [],
+   "core": [
+    {
+     "name": "DeMario Douglas",
+     "salary": 4800,
+     "proj": 8.52,
+     "actual": 12.6,
+     "value_x": 2.62
+    },
+    {
+     "name": "Drake Maye",
+     "salary": 4000,
+     "proj": 0.0,
+     "actual": null,
+     "value_x": 0.0
+    }
+   ],
+   "sleepers": [
+    {
+     "name": "Corey Kiner",
+     "salary": 4700,
+     "proj": 4.87,
+     "actual": 1.6,
+     "value_x": 0.34
+    },
+    {
+     "name": "Efton Chism III",
+     "salary": 3600,
+     "proj": 4.08,
+     "actual": 0.0,
+     "value_x": 0.0
+    },
+    {
+     "name": "Kyle Williams",
+     "salary": 3300,
+     "proj": 4.25,
+     "actual": 0.0,
+     "value_x": 0.0
+    },
+    {
+     "name": "Eli Raridon",
+     "salary": 2800,
+     "proj": 5.96,
+     "actual": 14.1,
+     "value_x": 5.04
+    },
+    {
+     "name": "Patriots",
+     "salary": 2100,
+     "proj": 4.72,
+     "actual": 2.0,
+     "value_x": 0.95
+    }
+   ],
+   "fades": [
+    {
+     "name": "Rhamondre Stevenson",
+     "salary": 6200,
+     "proj": 13.05,
+     "actual": 15.6,
+     "value_x": 2.52
+    },
+    {
+     "name": "TreVeyon Henderson",
+     "salary": 4000,
+     "proj": 0.0,
+     "actual": 0.0,
+     "value_x": 0.0
+    },
+    {
+     "name": "Romeo Doubs",
+     "salary": 4300,
+     "proj": 1.55,
+     "actual": 3.9,
+     "value_x": 0.91
+    }
+   ],
+   "boomPlayers": [
+    {
+     "name": "Justin Jefferson",
+     "pos": "WR",
+     "team": "MIN",
+     "salary": 8100,
+     "proj": 18.51,
+     "actual": 43.9,
+     "value_x": 5.42
+    },
+    {
+     "name": "Eli Raridon",
+     "pos": "TE",
+     "team": "NE",
+     "salary": 2800,
+     "proj": 5.96,
+     "actual": 14.1,
+     "value_x": 5.04
+    },
+    {
+     "name": "Tommy DeVito",
+     "pos": "QB",
+     "team": "NE",
+     "salary": 4800,
+     "proj": 12.31,
+     "actual": 21.7,
+     "value_x": 4.52
+    },
+    {
+     "name": "Kirk Cousins",
+     "pos": "QB",
+     "team": "MIN",
+     "salary": 5800,
+     "proj": 16.86,
+     "actual": 25.68,
+     "value_x": 4.43
+    },
+    {
+     "name": "Khalil Shakir",
+     "pos": "WR",
+     "team": "BUF",
+     "salary": 4600,
+     "proj": 10.33,
+     "actual": 20.0,
+     "value_x": 4.35
+    },
+    {
+     "name": "Bryce Young",
+     "pos": "QB",
+     "team": "CAR",
+     "salary": 5600,
+     "proj": 14.84,
+     "actual": 20.2,
+     "value_x": 3.61
+    },
+    {
+     "name": "Tetairoa McMillan",
+     "pos": "WR",
+     "team": "CAR",
+     "salary": 6400,
+     "proj": 13.63,
+     "actual": 22.4,
+     "value_x": 3.5
+    },
+    {
+     "name": "Josh Allen",
+     "pos": "QB",
+     "team": "BUF",
+     "salary": 7200,
+     "proj": 21.77,
+     "actual": 22.68,
+     "value_x": 3.15
+    }
+   ]
+  },
+  {
+   "id": 157402,
+   "name": "Primetime",
+   "type": "classic",
+   "maxProjLineup": {
+    "proj": 127.5,
+    "actual": 106.7,
+    "players": [
+     "Jaxon Smith-Njigba",
+     "CeeDee Lamb",
+     "Sam Darnold",
+     "Zach Charbonnet",
+     "Jaylen Warren",
+     "AJ Barner",
+     "Cooper Kupp",
+     "Ryan Flournoy",
+     "Steelers"
+    ]
+   },
+   "optimalLineup": {
+    "actual": 140.3,
+    "players": [
+     "CeeDee Lamb $8900",
+     "Zach Charbonnet $5700",
+     "Jaylen Warren $6100",
+     "Mason Rudolph $4500",
+     "DK Metcalf $5100",
+     "AJ Barner $3300",
+     "Xavier Hutchinson $3900",
+     "Pat Freiermuth $3700",
+     "Seahawks $3000"
+    ]
+   },
+   "mustPlays": [],
+   "core": [],
+   "sleepers": [],
+   "fades": [],
+   "boomPlayers": [
+    {
+     "name": "Zach Charbonnet",
+     "pos": "RB",
+     "team": "SEA",
+     "salary": 5700,
+     "proj": 15.77,
+     "actual": 29.5,
+     "value_x": 5.18
+    },
+    {
+     "name": "AJ Barner",
+     "pos": "TE",
+     "team": "SEA",
+     "salary": 3300,
+     "proj": 8.05,
+     "actual": 16.6,
+     "value_x": 5.03
+    },
+    {
+     "name": "Seahawks",
+     "pos": "DST",
+     "team": "SEA",
+     "salary": 3000,
+     "proj": 6.25,
+     "actual": 12.0,
+     "value_x": 4.0
+    },
+    {
+     "name": "CeeDee Lamb",
+     "pos": "WR",
+     "team": "DAL",
+     "salary": 8900,
+     "proj": 20.91,
+     "actual": 20.9,
+     "value_x": 2.35
+    }
+   ]
+  },
+  {
+   "id": 157403,
+   "name": "KC @ LAR",
+   "type": "showdown",
+   "maxProjLineup": {
+    "proj": 84.7,
+    "actual": 69.8,
+    "players": [
+     "CPT Patrick Mahomes",
+     "Kenneth Walker III",
+     "Blake Corum",
+     "Kyren Williams",
+     "Rams",
+     "CJ Daniels"
+    ]
+   },
+   "optimalLineup": {
+    "actual": 96.7,
+    "players": [
+     "CPT Josh Downs $8700",
+     "Kenneth Walker III $11400",
+     "Patrick Mahomes $10000",
+     "Blake Corum $9400",
+     "Justin Tucker $5000",
+     "Max Klare $4400"
+    ]
+   },
+   "mustPlays": [],
+   "core": [],
+   "sleepers": [],
+   "fades": [],
+   "boomPlayers": []
+  },
+  {
+   "id": 157404,
+   "name": "JAX @ CHI",
+   "type": "showdown",
+   "maxProjLineup": {
+    "proj": 90.0,
+    "actual": 104.0,
+    "players": [
+     "CPT Caleb Williams",
+     "Trevor Lawrence",
+     "Luther Burden III",
+     "Rome Odunze",
+     "Jakobi Meyers",
+     "Dameon Pierce"
+    ]
+   },
+   "optimalLineup": {
+    "actual": 125.3,
+    "players": [
+     "CPT Rome Odunze $10800",
+     "Caleb Williams $10600",
+     "Trevor Lawrence $10400",
+     "Jakobi Meyers $7800",
+     "Bears $3800",
+     "Zavion Thomas $2200"
+    ]
+   },
+   "mustPlays": [],
+   "core": [
+    {
+     "name": "D'Andre Swift",
+     "salary": 9400,
+     "proj": 15.39,
+     "actual": 3.5,
+     "value_x": 0.37
+    },
+    {
+     "name": "Rome Odunze",
+     "salary": 7200,
+     "proj": 12.88,
+     "actual": 32.9,
+     "value_x": 4.57
+    },
+    {
+     "name": "Caleb Williams",
+     "salary": 10600,
+     "proj": 19.15,
+     "actual": 21.16,
+     "value_x": 2.0
+    },
+    {
+     "name": "Colston Loveland",
+     "salary": 7000,
+     "proj": 0.0,
+     "actual": null,
+     "value_x": 0.0
+    },
+    {
+     "name": "Bears",
+     "salary": 3800,
+     "proj": 6.81,
+     "actual": 12.0,
+     "value_x": 3.16
+    }
+   ],
+   "sleepers": [
+    {
+     "name": "Bears",
+     "salary": 3800,
+     "proj": 6.81,
+     "actual": 12.0,
+     "value_x": 3.16
+    }
+   ],
+   "fades": [],
+   "boomPlayers": [
+    {
+     "name": "Tanner Koziol",
+     "pos": "TE",
+     "team": "JAX",
+     "salary": 600,
+     "proj": 2.24,
+     "actual": 3.8,
+     "value_x": 6.33
+    },
+    {
+     "name": "Zavion Thomas",
+     "pos": "WR",
+     "team": "CHI",
+     "salary": 2200,
+     "proj": 3.17,
+     "actual": 11.9,
+     "value_x": 5.41
+    },
+    {
+     "name": "Rome Odunze",
+     "pos": "WR",
+     "team": "CHI",
+     "salary": 7200,
+     "proj": 12.88,
+     "actual": 32.9,
+     "value_x": 4.57
+    },
+    {
+     "name": "Caleb Williams",
+     "pos": "QB",
+     "team": "CHI",
+     "salary": 10600,
+     "proj": 19.15,
+     "actual": 21.16,
+     "value_x": 2.0
+    }
+   ]
+  },
+  {
+   "id": 157405,
+   "name": "DET @ ATL",
+   "type": "showdown",
+   "maxProjLineup": {
+    "proj": 104.3,
+    "actual": 86.2,
+    "players": [
+     "CPT Bijan Robinson",
+     "Jahmyr Gibbs",
+     "Jared Goff",
+     "Drake London",
+     "Jam Miller",
+     "Nick Muse"
+    ]
+   },
+   "optimalLineup": {
+    "actual": 100.8,
+    "players": [
+     "CPT Drake London $14100",
+     "Jahmyr Gibbs $13000",
+     "Jared Goff $10000",
+     "Lions $3800",
+     "Andy Dalton $6000",
+     "Sione Vaki $3000"
+    ]
+   },
+   "mustPlays": [],
+   "core": [],
+   "sleepers": [],
+   "fades": [],
+   "boomPlayers": [
+    {
+     "name": "Drake London",
+     "pos": "WR",
+     "team": "ATL",
+     "salary": 9400,
+     "proj": 17.3,
+     "actual": 22.8,
+     "value_x": 2.43
+    },
+    {
+     "name": "Jahmyr Gibbs",
+     "pos": "RB",
+     "team": "DET",
+     "salary": 13000,
+     "proj": 29.28,
+     "actual": 23.5,
+     "value_x": 1.81
+    }
+   ]
+  },
+  {
+   "id": 157406,
+   "name": "LAC @ TB",
+   "type": "showdown",
+   "maxProjLineup": {
+    "proj": 82.7,
+    "actual": 68.1,
+    "players": [
+     "CPT Bucky Irving",
+     "Omarion Hampton",
+     "Justin Herbert",
+     "Chase McLaughlin",
+     "Buccaneers",
+     "Chargers"
+    ]
+   },
+   "optimalLineup": {
+    "actual": 106.8,
+    "players": [
+     "CPT Bucky Irving $17400",
+     "Ladd McConkey $8000",
+     "Chase McLaughlin $5200",
+     "Buccaneers $4600",
+     "Cameron Dicker $4800",
+     "Baker Mayfield $9000"
+    ]
+   },
+   "mustPlays": [],
+   "core": [],
+   "sleepers": [],
+   "fades": [],
+   "boomPlayers": [
+    {
+     "name": "Ladd McConkey",
+     "pos": "WR",
+     "team": "LAC",
+     "salary": 8000,
+     "proj": 10.83,
+     "actual": 20.2,
+     "value_x": 2.52
+    },
+    {
+     "name": "Baker Mayfield",
+     "pos": "QB",
+     "team": "TB",
+     "salary": 9000,
+     "proj": 6.17,
+     "actual": 20.36,
+     "value_x": 2.26
+    },
+    {
+     "name": "Bucky Irving",
+     "pos": "RB",
+     "team": "TB",
+     "salary": 11600,
+     "proj": 21.45,
+     "actual": 20.8,
+     "value_x": 1.79
+    }
+   ]
+  },
+  {
+   "id": 157407,
+   "name": "SF @ NYG",
+   "type": "showdown",
+   "maxProjLineup": {
+    "proj": 101.8,
+    "actual": 118.0,
+    "players": [
+     "CPT Brock Purdy",
+     "Christian McCaffrey",
+     "George Kittle",
+     "Isaiah Likely",
+     "Devin Singletary",
+     "Brandin Cooks"
+    ]
+   },
+   "optimalLineup": {
+    "actual": 142.7,
+    "players": [
+     "CPT Brock Purdy $15600",
+     "Christian McCaffrey $11800",
+     "Isaiah Likely $7800",
+     "Devin Singletary $4000",
+     "Keenan Allen $6400",
+     "Darnell Mooney $3000"
+    ]
+   },
+   "mustPlays": [
+    {
+     "name": "Christian McCaffrey",
+     "salary": 11800,
+     "proj": 21.5,
+     "actual": 24.8,
+     "value_x": 2.1
+    },
+    {
+     "name": "Brock Purdy",
+     "salary": 10400,
+     "proj": 21.8,
+     "actual": 32.32,
+     "value_x": 3.11
+    },
+    {
+     "name": "George Kittle",
+     "salary": 8800,
+     "proj": 16.3,
+     "actual": 14.8,
+     "value_x": 1.68
+    }
+   ],
+   "core": [],
+   "sleepers": [
+    {
+     "name": "Brandin Cooks",
+     "salary": 1800,
+     "proj": 7.8,
+     "actual": 0.0,
+     "value_x": 0.0
+    },
+    {
+     "name": "Jacob Cowing",
+     "salary": 1200,
+     "proj": 5.5,
+     "actual": 0.0,
+     "value_x": 0.0
+    }
+   ],
+   "fades": [
+    {
+     "name": "Mike Evans",
+     "salary": 8400,
+     "proj": 13.0,
+     "actual": 9.4,
+     "value_x": 1.12
+    }
+   ],
+   "boomPlayers": [
+    {
+     "name": "Phil Mafah",
+     "pos": "RB",
+     "team": "NYG",
+     "salary": 200,
+     "proj": 0.31,
+     "actual": 2.1,
+     "value_x": 10.5
+    },
+    {
+     "name": "Luke Farrell",
+     "pos": "TE",
+     "team": "SF",
+     "salary": 1600,
+     "proj": 1.17,
+     "actual": 9.8,
+     "value_x": 6.12
+    },
+    {
+     "name": "Darnell Mooney",
+     "pos": "WR",
+     "team": "NYG",
+     "salary": 3000,
+     "proj": 2.66,
+     "actual": 16.6,
+     "value_x": 5.53
+    },
+    {
+     "name": "Keenan Allen",
+     "pos": "WR",
+     "team": "SF",
+     "salary": 6400,
+     "proj": 8.76,
+     "actual": 22.9,
+     "value_x": 3.58
+    },
+    {
+     "name": "Brock Purdy",
+     "pos": "QB",
+     "team": "SF",
+     "salary": 10400,
+     "proj": 21.8,
+     "actual": 32.32,
+     "value_x": 3.11
+    },
+    {
+     "name": "Christian McCaffrey",
+     "pos": "RB",
+     "team": "SF",
+     "salary": 11800,
+     "proj": 21.5,
+     "actual": 24.8,
+     "value_x": 2.1
+    }
+   ]
+  },
+  {
+   "id": 157408,
+   "name": "CIN @ CLE",
+   "type": "showdown",
+   "maxProjLineup": {
+    "proj": 87.9,
+    "actual": 87.2,
+    "players": [
+     "CPT Joe Burrow",
+     "Ja'Marr Chase",
+     "Chase Brown",
+     "Dylan Sampson",
+     "Bengals",
+     "Jerry Jeudy"
+    ]
+   },
+   "optimalLineup": {
+    "actual": 122.8,
+    "players": [
+     "CPT Ja'Marr Chase $17400",
+     "Shedeur Sanders $8800",
+     "Harold Fannin Jr. $7600",
+     "KC Concepcion Jr. $7200",
+     "Dylan Sampson $5000",
+     "Browns $3600"
+    ]
+   },
+   "mustPlays": [],
+   "core": [],
+   "sleepers": [],
+   "fades": [],
+   "boomPlayers": [
+    {
+     "name": "Tahj Brooks",
+     "pos": "RB",
+     "team": "CIN",
+     "salary": 400,
+     "proj": 0.46,
+     "actual": 1.8,
+     "value_x": 4.5
+    },
+    {
+     "name": "Ja'Marr Chase",
+     "pos": "WR",
+     "team": "CIN",
+     "salary": 11600,
+     "proj": 19.0,
+     "actual": 32.2,
+     "value_x": 2.78
+    },
+    {
+     "name": "Shedeur Sanders",
+     "pos": "QB",
+     "team": "CLE",
+     "salary": 8800,
+     "proj": 12.98,
+     "actual": 22.86,
+     "value_x": 2.6
+    }
+   ]
+  },
+  {
+   "id": 157410,
+   "name": "WAS @ TEN",
+   "type": "showdown",
+   "maxProjLineup": {
+    "proj": 87.6,
+    "actual": 55.6,
+    "players": [
+     "CPT Jayden Daniels",
+     "Tony Pollard",
+     "Cam Ward",
+     "Rachaad White",
+     "Joey Slye",
+     "Austin Ekeler"
+    ]
+   },
+   "optimalLineup": {
+    "actual": 135.7,
+    "players": [
+     "CPT Carnell Tate $13500",
+     "Tony Pollard $10000",
+     "Cam Ward $9600",
+     "Xavier Restrepo $1000",
+     "Jacory Croskey-Merritt $8600",
+     "Marcus Mariota $6000"
+    ]
+   },
+   "mustPlays": [],
+   "core": [
+    {
+     "name": "Rachaad White",
+     "salary": 5600,
+     "proj": 12.0,
+     "actual": 0.0,
+     "value_x": 0.0
+    },
+    {
+     "name": "Jayden Daniels",
+     "salary": 10400,
+     "proj": 19.3,
+     "actual": 0.4,
+     "value_x": 0.04
+    }
+   ],
+   "sleepers": [
+    {
+     "name": "Antonio Williams",
+     "salary": 6800,
+     "proj": 0.0,
+     "actual": null,
+     "value_x": 0.0
+    },
+    {
+     "name": "Austin Ekeler",
+     "salary": 3600,
+     "proj": 6.5,
+     "actual": 5.2,
+     "value_x": 1.44
+    }
+   ],
+   "fades": [
+    {
+     "name": "Stefon Diggs",
+     "salary": 9200,
+     "proj": 8.5,
+     "actual": 6.0,
+     "value_x": 0.65
+    },
+    {
+     "name": "Commanders",
+     "salary": 4400,
+     "proj": 5.64,
+     "actual": 1.0,
+     "value_x": 0.23
+    }
+   ],
+   "boomPlayers": [
+    {
+     "name": "Xavier Restrepo",
+     "pos": "WR",
+     "team": "TEN",
+     "salary": 1000,
+     "proj": 3.64,
+     "actual": 11.9,
+     "value_x": 11.9
+    },
+    {
+     "name": "Ben Sinnott",
+     "pos": "TE",
+     "team": "WAS",
+     "salary": 1200,
+     "proj": 1.74,
+     "actual": 4.9,
+     "value_x": 4.08
+    },
+    {
+     "name": "Carnell Tate",
+     "pos": "WR",
+     "team": "TEN",
+     "salary": 9000,
+     "proj": 13.02,
+     "actual": 33.7,
+     "value_x": 3.74
+    },
+    {
+     "name": "Marcus Mariota",
+     "pos": "QB",
+     "team": "WAS",
+     "salary": 6000,
+     "proj": 0.0,
+     "actual": 20.5,
+     "value_x": 3.42
+    },
+    {
+     "name": "Cam Ward",
+     "pos": "QB",
+     "team": "TEN",
+     "salary": 9600,
+     "proj": 14.68,
+     "actual": 26.1,
+     "value_x": 2.72
+    }
+   ]
+  },
+  {
+   "id": 157411,
+   "name": "PHI @ ARI",
+   "type": "showdown",
+   "maxProjLineup": {
+    "proj": 81.3,
+    "actual": 81.0,
+    "players": [
+     "CPT DeVonta Smith",
+     "Joe Milton III",
+     "Trey McBride",
+     "Tyler Allgeier",
+     "Cardinals",
+     "Zay Jones"
+    ]
+   },
+   "optimalLineup": {
+    "actual": 161.0,
+    "players": [
+     "CPT Reggie Virgil $3000",
+     "Tyler Allgeier $8200",
+     "Kedon Slovis $8000",
+     "Chad Ryland $5000",
+     "Harrison Wallace III $3200",
+     "Saquon Barkley $9600"
+    ]
+   },
+   "mustPlays": [],
+   "core": [],
+   "sleepers": [],
+   "fades": [],
+   "boomPlayers": [
+    {
+     "name": "Reggie Virgil",
+     "pos": "WR",
+     "team": "ARI",
+     "salary": 2000,
+     "proj": 2.12,
+     "actual": 28.4,
+     "value_x": 14.2
+    },
+    {
+     "name": "Harrison Wallace III",
+     "pos": "WR",
+     "team": "ARI",
+     "salary": 3200,
+     "proj": 5.82,
+     "actual": 24.4,
+     "value_x": 7.62
+    },
+    {
+     "name": "Kedon Slovis",
+     "pos": "QB",
+     "team": "ARI",
+     "salary": 8000,
+     "proj": 10.28,
+     "actual": 26.36,
+     "value_x": 3.29
+    },
+    {
+     "name": "Tyler Allgeier",
+     "pos": "RB",
+     "team": "ARI",
+     "salary": 8200,
+     "proj": 13.28,
+     "actual": 24.8,
+     "value_x": 3.02
+    },
+    {
+     "name": "Saquon Barkley",
+     "pos": "RB",
+     "team": "PHI",
+     "salary": 9600,
+     "proj": 4.43,
+     "actual": 26.8,
+     "value_x": 2.79
+    }
+   ]
+  },
+  {
+   "id": 157412,
+   "name": "MIA @ DEN",
+   "type": "showdown",
+   "maxProjLineup": {
+    "proj": 77.2,
+    "actual": 80.3,
+    "players": [
+     "CPT Jonah Coleman",
+     "Bo Nix",
+     "Ollie Gordon II",
+     "Broncos",
+     "Wil Lutz",
+     "Marvin Mims Jr."
+    ]
+   },
+   "optimalLineup": {
+    "actual": 132.0,
+    "players": [
+     "CPT Pat Bryant $9600",
+     "Jonah Coleman $10600",
+     "Bo Nix $10000",
+     "Wil Lutz $5400",
+     "RJ Harvey $7600",
+     "Chris Bell $3200"
+    ]
+   },
+   "mustPlays": [],
+   "core": [],
+   "sleepers": [],
+   "fades": [],
+   "boomPlayers": [
+    {
+     "name": "Pat Bryant",
+     "pos": "WR",
+     "team": "DEN",
+     "salary": 6400,
+     "proj": 7.77,
+     "actual": 34.5,
+     "value_x": 5.39
+    },
+    {
+     "name": "Bo Nix",
+     "pos": "QB",
+     "team": "DEN",
+     "salary": 10000,
+     "proj": 16.07,
+     "actual": 22.42,
+     "value_x": 2.24
+    }
+   ]
+  },
+  {
+   "id": 157413,
+   "name": "BUF @ NE",
+   "type": "showdown",
+   "maxProjLineup": {
+    "proj": 85.9,
+    "actual": 95.4,
+    "players": [
+     "CPT Josh Allen",
+     "James Cook III",
+     "Khalil Shakir",
+     "Tyler Bass",
+     "Bills",
+     "Eli Raridon"
+    ]
+   },
+   "optimalLineup": {
+    "actual": 120.9,
+    "players": [
+     "CPT Josh Allen $17400",
+     "Tommy DeVito $8800",
+     "Khalil Shakir $7200",
+     "Dalton Kincaid $6800",
+     "Andy Borregales $5000",
+     "Eli Raridon $3800"
+    ]
+   },
+   "mustPlays": [],
+   "core": [
+    {
+     "name": "DeMario Douglas",
+     "salary": 7800,
+     "proj": 8.52,
+     "actual": 12.6,
+     "value_x": 1.62
+    },
+    {
+     "name": "Drake Maye",
+     "salary": 6000,
+     "proj": 0.0,
+     "actual": null,
+     "value_x": 0.0
+    }
+   ],
+   "sleepers": [
+    {
+     "name": "Corey Kiner",
+     "salary": 4200,
+     "proj": 4.87,
+     "actual": 1.6,
+     "value_x": 0.38
+    },
+    {
+     "name": "Efton Chism III",
+     "salary": 3600,
+     "proj": 4.08,
+     "actual": 0.0,
+     "value_x": 0.0
+    },
+    {
+     "name": "Kyle Williams",
+     "salary": 3200,
+     "proj": 4.25,
+     "actual": 0.0,
+     "value_x": 0.0
+    },
+    {
+     "name": "Eli Raridon",
+     "salary": 3800,
+     "proj": 5.96,
+     "actual": 14.1,
+     "value_x": 3.71
+    },
+    {
+     "name": "Patriots",
+     "salary": 3000,
+     "proj": 4.72,
+     "actual": 2.0,
+     "value_x": 0.67
+    }
+   ],
+   "fades": [
+    {
+     "name": "Rhamondre Stevenson",
+     "salary": 10200,
+     "proj": 13.05,
+     "actual": 15.6,
+     "value_x": 1.53
+    },
+    {
+     "name": "Romeo Doubs",
+     "salary": 6400,
+     "proj": 1.55,
+     "actual": 3.9,
+     "value_x": 0.61
+    }
+   ],
+   "boomPlayers": [
+    {
+     "name": "Khalil Shakir",
+     "pos": "WR",
+     "team": "BUF",
+     "salary": 7200,
+     "proj": 10.33,
+     "actual": 20.0,
+     "value_x": 2.78
+    },
+    {
+     "name": "Tommy DeVito",
+     "pos": "QB",
+     "team": "NE",
+     "salary": 8800,
+     "proj": 12.31,
+     "actual": 21.7,
+     "value_x": 2.47
+    },
+    {
+     "name": "Josh Allen",
+     "pos": "QB",
+     "team": "BUF",
+     "salary": 11600,
+     "proj": 21.77,
+     "actual": 22.68,
+     "value_x": 1.96
+    }
+   ]
+  },
+  {
+   "id": 157414,
+   "name": "CAR @ MIN",
+   "type": "showdown",
+   "maxProjLineup": {
+    "proj": 86.1,
+    "actual": 130.7,
+    "players": [
+     "CPT Justin Jefferson",
+     "Chuba Hubbard",
+     "Kirk Cousins",
+     "Will Reichard",
+     "Vikings",
+     "Tommy Tremble"
+    ]
+   },
+   "optimalLineup": {
+    "actual": 148.5,
+    "players": [
+     "CPT Justin Jefferson $16500",
+     "Kirk Cousins $9800",
+     "Tetairoa McMillan $9400",
+     "Will Reichard $5000",
+     "Darren Waller $4400",
+     "Tai Felton $3000"
+    ]
+   },
+   "mustPlays": [],
+   "core": [],
+   "sleepers": [],
+   "fades": [],
+   "boomPlayers": [
+    {
+     "name": "DeeJay Dallas",
+     "pos": "RB",
+     "team": "MIN",
+     "salary": 400,
+     "proj": 0.96,
+     "actual": 1.9,
+     "value_x": 4.75
+    },
+    {
+     "name": "Justin Jefferson",
+     "pos": "WR",
+     "team": "MIN",
+     "salary": 11000,
+     "proj": 18.51,
+     "actual": 43.9,
+     "value_x": 3.99
+    },
+    {
+     "name": "Kirk Cousins",
+     "pos": "QB",
+     "team": "MIN",
+     "salary": 9800,
+     "proj": 16.86,
+     "actual": 25.68,
+     "value_x": 2.62
+    },
+    {
+     "name": "Tetairoa McMillan",
+     "pos": "WR",
+     "team": "CAR",
+     "salary": 9400,
+     "proj": 13.63,
+     "actual": 22.4,
+     "value_x": 2.38
+    },
+    {
+     "name": "Bryce Young",
+     "pos": "QB",
+     "team": "CAR",
+     "salary": 9600,
+     "proj": 14.84,
+     "actual": 20.2,
+     "value_x": 2.1
+    }
+   ]
+  },
+  {
+   "id": 157415,
+   "name": "HOU @ PIT",
+   "type": "showdown",
+   "maxProjLineup": {
+    "proj": 78.1,
+    "actual": 58.7,
+    "players": [
+     "CPT C.J. Stroud",
+     "Nico Collins",
+     "Jaylen Warren",
+     "Ka'imi Fairbairn",
+     "Chris Boswell",
+     "Xavier Hutchinson"
+    ]
+   },
+   "optimalLineup": {
+    "actual": 81.5,
+    "players": [
+     "CPT Mason Rudolph $12900",
+     "C.J. Stroud $10600",
+     "Jaylen Warren $9200",
+     "DK Metcalf $8000",
+     "Xavier Hutchinson $3600",
+     "Pat Freiermuth $4400"
+    ]
+   },
+   "mustPlays": [],
+   "core": [],
+   "sleepers": [],
+   "fades": [],
+   "boomPlayers": [
+    {
+     "name": "Josh Kelly",
+     "pos": "WR",
+     "team": "HOU",
+     "salary": 200,
+     "proj": 0.13,
+     "actual": 1.7,
+     "value_x": 8.5
+    },
+    {
+     "name": "Marlin Klein",
+     "pos": "TE",
+     "team": "HOU",
+     "salary": 1200,
+     "proj": 1.58,
+     "actual": 9.2,
+     "value_x": 7.67
+    }
+   ]
+  },
+  {
+   "id": 157416,
+   "name": "DAL @ SEA",
+   "type": "showdown",
+   "maxProjLineup": {
+    "proj": 105.4,
+    "actual": 81.1,
+    "players": [
+     "CPT Jaxon Smith-Njigba",
+     "CeeDee Lamb",
+     "Sam Darnold",
+     "Zach Charbonnet",
+     "AJ Barner",
+     "Camden Brown"
+    ]
+   },
+   "optimalLineup": {
+    "actual": 118.0,
+    "players": [
+     "CPT Zach Charbonnet $11400",
+     "CeeDee Lamb $10800",
+     "Jason Myers $5400",
+     "AJ Barner $4400",
+     "Seahawks $4000",
+     "Emanuel Wilson $2800"
+    ]
+   },
+   "mustPlays": [],
+   "core": [],
+   "sleepers": [],
+   "fades": [],
+   "boomPlayers": [
+    {
+     "name": "Velus Jones Jr.",
+     "pos": "RB",
+     "team": "SEA",
+     "salary": 200,
+     "proj": 0.93,
+     "actual": 1.8,
+     "value_x": 9.0
+    },
+    {
+     "name": "Luke Schoonmaker",
+     "pos": "TE",
+     "team": "DAL",
+     "salary": 600,
+     "proj": 2.31,
+     "actual": 2.9,
+     "value_x": 4.83
+    },
+    {
+     "name": "Emanuel Wilson",
+     "pos": "RB",
+     "team": "SEA",
+     "salary": 2800,
+     "proj": 5.63,
+     "actual": 11.2,
+     "value_x": 4.0
+    },
+    {
+     "name": "Zach Charbonnet",
+     "pos": "RB",
+     "team": "SEA",
+     "salary": 7600,
+     "proj": 15.77,
+     "actual": 29.5,
+     "value_x": 3.88
+    },
+    {
+     "name": "CeeDee Lamb",
+     "pos": "WR",
+     "team": "DAL",
+     "salary": 10800,
+     "proj": 20.91,
+     "actual": 20.9,
+     "value_x": 1.94
+    }
+   ]
+  },
+  {
+   "id": 157746,
+   "name": "GB @ NO",
+   "type": "showdown",
+   "maxProjLineup": {
+    "proj": 90.0,
+    "actual": 118.0,
+    "players": [
+     "CPT Jordan Love",
+     "Matthew Golden",
+     "Christian Watson",
+     "Chris Olave",
+     "Packers",
+     "Audric Estime"
+    ]
+   },
+   "optimalLineup": {
+    "actual": 142.0,
+    "players": [
+     "CPT Matthew Golden $13500",
+     "Jordan Love $10000",
+     "Christian Watson $9600",
+     "Trey Smack $5200",
+     "Audric Estime $2400",
+     "Travis Etienne Jr. $7400"
+    ]
+   },
+   "mustPlays": [],
+   "core": [],
+   "sleepers": [],
+   "fades": [],
+   "boomPlayers": [
+    {
+     "name": "Audric Estime",
+     "pos": "RB",
+     "team": "NO",
+     "salary": 2400,
+     "proj": 4.62,
+     "actual": 13.6,
+     "value_x": 5.67
+    },
+    {
+     "name": "Noah Fant",
+     "pos": "TE",
+     "team": "NO",
+     "salary": 2600,
+     "proj": 3.88,
+     "actual": 11.0,
+     "value_x": 4.23
+    },
+    {
+     "name": "Matthew Golden",
+     "pos": "WR",
+     "team": "GB",
+     "salary": 9000,
+     "proj": 16.98,
+     "actual": 28.6,
+     "value_x": 3.18
+    },
+    {
+     "name": "Jordan Love",
+     "pos": "QB",
+     "team": "GB",
+     "salary": 10000,
+     "proj": 19.14,
+     "actual": 27.76,
+     "value_x": 2.78
+    },
+    {
+     "name": "Christian Watson",
+     "pos": "WR",
+     "team": "GB",
+     "salary": 9600,
+     "proj": 16.13,
+     "actual": 23.3,
+     "value_x": 2.43
+    }
+   ]
+  }
+ ]
+}
