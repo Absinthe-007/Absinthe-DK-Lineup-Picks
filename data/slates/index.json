@@ -1,60 +1,60 @@
 {
- "updated": "2026-12-06T22:28+00:00",
+ "updated": "2026-12-08T03:28+00:00",
  "week": 13,
- "default": 157402,
+ "default": 157848,
  "slates": [
   {
-   "id": 157402,
-   "name": "Primetime",
-   "start": "2026-12-06T20:20",
-   "games": 2,
+   "id": 157847,
+   "name": "Thu-Mon",
+   "start": "2026-12-10T20:15",
+   "games": 15,
    "featured": false,
    "type": "classic",
-   "players": 104,
+   "players": 775,
    "matched": {
-    "sleeper": 103,
-    "espn": 79,
-    "fantasypros": 71,
-    "cbs": 54,
-    "numberfire": 72,
-    "dff": 25,
-    "props": 31
+    "sleeper": 763,
+    "espn": 565,
+    "fantasypros": 278,
+    "cbs": 386,
+    "numberfire": 0,
+    "dff": 0,
+    "props": 28
    }
   },
   {
-   "id": 157415,
-   "name": "HOU @ PIT",
-   "start": "2026-12-06T20:20",
-   "games": 1,
+   "id": 157848,
+   "name": "Main",
+   "start": "2026-12-13T13:00",
+   "games": 12,
    "featured": true,
-   "type": "showdown",
-   "players": 53,
+   "type": "classic",
+   "players": 624,
    "matched": {
-    "sleeper": 52,
-    "espn": 43,
-    "fantasypros": 39,
-    "cbs": 33,
-    "numberfire": 37,
-    "dff": 16,
-    "props": 19
+    "sleeper": 614,
+    "espn": 450,
+    "fantasypros": 216,
+    "cbs": 312,
+    "numberfire": 0,
+    "dff": 0,
+    "props": 14
    }
   },
   {
-   "id": 157416,
-   "name": "DAL @ SEA",
-   "start": "2026-12-07T20:15",
+   "id": 157854,
+   "name": "MIN @ NE",
+   "start": "2026-12-10T20:15",
    "games": 1,
    "featured": true,
    "type": "showdown",
-   "players": 55,
+   "players": 54,
    "matched": {
-    "sleeper": 55,
-    "espn": 40,
-    "fantasypros": 36,
-    "cbs": 25,
-    "numberfire": 35,
-    "dff": 13,
-    "props": 16
+    "sleeper": 53,
+    "espn": 42,
+    "fantasypros": 20,
+    "cbs": 24,
+    "numberfire": 0,
+    "dff": 0,
+    "props": 14
    }
   }
  ]
