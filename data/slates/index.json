@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T07:05+00:00",
+ "updated": "2026-12-11T11:07+00:00",
  "week": 14,
  "default": 157848,
  "slates": [
@@ -51,7 +51,7 @@
     "sleeper": 463,
     "espn": 328,
     "fantasypros": 306,
-    "cbs": 236,
+    "cbs": 235,
     "numberfire": 326,
     "dff": 91,
     "props": 125
@@ -69,7 +69,7 @@
     "sleeper": 158,
     "espn": 122,
     "fantasypros": 106,
-    "cbs": 76,
+    "cbs": 77,
     "numberfire": 104,
     "dff": 35,
     "props": 37
@@ -87,7 +87,7 @@
     "sleeper": 111,
     "espn": 84,
     "fantasypros": 69,
-    "cbs": 49,
+    "cbs": 50,
     "numberfire": 73,
     "dff": 25,
     "props": 25
@@ -123,7 +123,7 @@
     "sleeper": 51,
     "espn": 38,
     "fantasypros": 36,
-    "cbs": 31,
+    "cbs": 30,
     "numberfire": 40,
     "dff": 10,
     "props": 17
@@ -141,7 +141,7 @@
     "sleeper": 53,
     "espn": 36,
     "fantasypros": 35,
-    "cbs": 27,
+    "cbs": 28,
     "numberfire": 41,
     "dff": 10,
     "props": 20
@@ -177,7 +177,7 @@
     "sleeper": 54,
     "espn": 38,
     "fantasypros": 37,
-    "cbs": 30,
+    "cbs": 29,
     "numberfire": 33,
     "dff": 10,
     "props": 14
@@ -321,7 +321,7 @@
     "sleeper": 60,
     "espn": 47,
     "fantasypros": 36,
-    "cbs": 27,
+    "cbs": 28,
     "numberfire": 40,
     "dff": 13,
     "props": 16
