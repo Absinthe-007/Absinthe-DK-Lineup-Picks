@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-14T04:59+00:00",
+ "updated": "2026-12-14T05:52+00:00",
  "week": 14,
- "default": 157884,
+ "default": 157983,
  "slates": [
   {
    "id": 157884,
@@ -15,10 +15,28 @@
     "sleeper": 102,
     "espn": 81,
     "fantasypros": 34,
-    "cbs": 54,
+    "cbs": 53,
     "numberfire": 35,
     "dff": 9,
     "props": 27
+   }
+  },
+  {
+   "id": 157983,
+   "name": "Main",
+   "start": "2026-12-20T13:00",
+   "games": 11,
+   "featured": true,
+   "type": "classic",
+   "players": 574,
+   "matched": {
+    "sleeper": 564,
+    "espn": 423,
+    "fantasypros": 0,
+    "cbs": 275,
+    "numberfire": 0,
+    "dff": 0,
+    "props": 0
    }
   },
   {
@@ -33,7 +51,7 @@
     "sleeper": 51,
     "espn": 41,
     "fantasypros": 36,
-    "cbs": 30,
+    "cbs": 29,
     "numberfire": 35,
     "dff": 10,
     "props": 18
