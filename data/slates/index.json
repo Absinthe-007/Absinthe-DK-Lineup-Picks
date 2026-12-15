@@ -1,24 +1,42 @@
 {
- "updated": "2026-12-14T05:52+00:00",
- "week": 14,
+ "updated": "2026-12-15T11:22+00:00",
+ "week": 15,
  "default": 157983,
  "slates": [
   {
-   "id": 157884,
-   "name": "Mon-Thu",
-   "start": "2026-12-14T20:15",
-   "games": 2,
+   "id": 158279,
+   "name": "Thu-Mon",
+   "start": "2026-12-17T20:15",
+   "games": 16,
    "featured": false,
    "type": "classic",
-   "players": 104,
+   "players": 837,
+   "matched": {
+    "sleeper": 823,
+    "espn": 615,
+    "fantasypros": 303,
+    "cbs": 390,
+    "numberfire": 0,
+    "dff": 0,
+    "props": 64
+   }
+  },
+  {
+   "id": 158320,
+   "name": "Sat",
+   "start": "2026-12-19T17:00",
+   "games": 2,
+   "featured": true,
+   "type": "classic",
+   "players": 103,
    "matched": {
     "sleeper": 102,
-    "espn": 81,
-    "fantasypros": 34,
-    "cbs": 53,
-    "numberfire": 35,
-    "dff": 9,
-    "props": 27
+    "espn": 75,
+    "fantasypros": 42,
+    "cbs": 43,
+    "numberfire": 0,
+    "dff": 0,
+    "props": 24
    }
   },
   {
@@ -32,29 +50,29 @@
    "matched": {
     "sleeper": 564,
     "espn": 423,
-    "fantasypros": 0,
-    "cbs": 275,
+    "fantasypros": 203,
+    "cbs": 277,
     "numberfire": 0,
     "dff": 0,
     "props": 0
    }
   },
   {
-   "id": 157868,
-   "name": "PIT @ JAX",
-   "start": "2026-12-14T20:15",
+   "id": 158286,
+   "name": "SF @ LAC",
+   "start": "2026-12-17T20:15",
    "games": 1,
    "featured": true,
    "type": "showdown",
-   "players": 52,
+   "players": 56,
    "matched": {
-    "sleeper": 51,
-    "espn": 41,
-    "fantasypros": 36,
-    "cbs": 29,
-    "numberfire": 35,
-    "dff": 10,
-    "props": 18
+    "sleeper": 55,
+    "espn": 44,
+    "fantasypros": 23,
+    "cbs": 27,
+    "numberfire": 0,
+    "dff": 0,
+    "props": 13
    }
   }
  ]
