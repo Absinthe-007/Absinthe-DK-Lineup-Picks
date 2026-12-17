@@ -93,6 +93,7 @@ def known_groups(outdir):
     out = []
     for g in old:
         try:
+            if g.get("src") == "dff": continue  # rebuilt from DailyFantasyFuel itself, not from the cache
             if datetime.fromisoformat(g["start"]) > now and (outdir / f"{g['id']}.json").exists():
                 out.append({k: v for k, v in g.items() if k not in ("players", "matched")})
         except Exception:
