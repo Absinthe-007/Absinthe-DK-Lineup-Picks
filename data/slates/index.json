@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T15:41+00:00",
+ "updated": "2026-12-17T21:41+00:00",
  "week": 15,
  "default": 157983,
  "slates": [
@@ -12,13 +12,13 @@
    "type": "classic",
    "players": 837,
    "matched": {
-    "sleeper": 823,
-    "espn": 616,
-    "fantasypros": 324,
-    "cbs": 391,
-    "numberfire": 565,
-    "dff": 0,
-    "props": 72
+    "sleeper": 817,
+    "espn": 615,
+    "fantasypros": 469,
+    "cbs": 390,
+    "numberfire": 571,
+    "dff": 156,
+    "props": 205
    }
   },
   {
@@ -32,11 +32,11 @@
    "matched": {
     "sleeper": 102,
     "espn": 76,
-    "fantasypros": 42,
-    "cbs": 43,
-    "numberfire": 69,
-    "dff": 0,
-    "props": 24
+    "fantasypros": 55,
+    "cbs": 42,
+    "numberfire": 70,
+    "dff": 25,
+    "props": 29
    }
   },
   {
@@ -48,13 +48,13 @@
    "type": "classic",
    "players": 574,
    "matched": {
-    "sleeper": 564,
-    "espn": 423,
-    "fantasypros": 222,
+    "sleeper": 559,
+    "espn": 422,
+    "fantasypros": 322,
     "cbs": 278,
-    "numberfire": 385,
-    "dff": 0,
-    "props": 8
+    "numberfire": 390,
+    "dff": 116,
+    "props": 132
    }
   },
   {
@@ -68,11 +68,11 @@
    "matched": {
     "sleeper": 55,
     "espn": 44,
-    "fantasypros": 25,
+    "fantasypros": 35,
     "cbs": 27,
     "numberfire": 36,
-    "dff": 0,
-    "props": 13
+    "dff": 10,
+    "props": 17
    }
   }
  ]
