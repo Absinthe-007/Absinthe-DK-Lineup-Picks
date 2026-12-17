@@ -55,8 +55,52 @@ def p_over(mean, threshold, sd):
     return 1 - phi((threshold - mean) / sd)
 
 # ---------- DraftKings ----------
+# DraftKings started answering the bare lobby request from GitHub's runners with 403 Forbidden (Dec 16, 2026).
+# Send the headers a browser on draftkings.com sends, and if DK still refuses, fall back to the draft groups we
+# already know (data/slates/index.json) and their cached salaries, so projections/injuries/Vegas keep refreshing.
+DK_HEADERS = {"Accept": "application/json, text/plain, */*", "Accept-Language": "en-US,en;q=0.9",
+              "Referer": "https://www.draftkings.com/lobby", "Origin": "https://www.draftkings.com"}
+DK_BLOCKED = []  # DK requests that failed this run (reported as a workflow warning)
+_LOBBY = {}
+
+def dk_get(url, as_json=True):
+    try:
+        return get(url, DK_HEADERS, as_json=as_json)
+    except Exception as e:
+        DK_BLOCKED.append(f"{url.split('?')[0]}: {getattr(e, 'code', '') or e}")
+        print("DraftKings request failed", url, e, file=sys.stderr)
+        raise
+
+def dk_lobby():
+    if "data" not in _LOBBY:
+        _LOBBY["data"] = None
+        for url in ("https://www.draftkings.com/lobby/getcontests?sport=NFL",
+                    "https://www.draftkings.com/lobby/getcontests?sport=NFL&format=json"):
+            try:
+                _LOBBY["data"] = dk_get(url); break
+            except Exception:
+                continue
+    if _LOBBY["data"] is None:
+        raise RuntimeError("DraftKings lobby unreachable")
+    return _LOBBY["data"]
+
+def known_groups(outdir):
+    """Draft groups from the last good build that haven't locked yet (used when the DK lobby is unreachable)."""
+    try: old = json.loads((outdir / "index.json").read_text())["slates"]
+    except Exception: return []
+    from zoneinfo import ZoneInfo
+    now = datetime.now(ZoneInfo("America/New_York")).replace(tzinfo=None)
+    out = []
+    for g in old:
+        try:
+            if datetime.fromisoformat(g["start"]) > now and (outdir / f"{g['id']}.json").exists():
+                out.append({k: v for k, v in g.items() if k not in ("players", "matched")})
+        except Exception:
+            continue
+    return out
+
 def classic_groups():
-    lobby = get("https://www.draftkings.com/lobby/getcontests?sport=NFL")
+    lobby = dk_lobby()
     now = datetime.now(timezone.utc).replace(tzinfo=None)
     out = []
     for g in lobby["DraftGroups"]:
@@ -73,7 +117,7 @@ def classic_groups():
 
 def showdown_groups():
     """Single-game Showdown Captain Mode draft groups (GameTypeId 96) starting within 6 days."""
-    lobby = get("https://www.draftkings.com/lobby/getcontests?sport=NFL")
+    lobby = dk_lobby()
     now = datetime.now(timezone.utc).replace(tzinfo=None)
     out = []
     for g in lobby["DraftGroups"]:
@@ -102,7 +146,10 @@ def dk_showdown_players(dg, ctype=96):
     return out
 
 def dk_players(dg, ctype=21):
-    txt = get(f"https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId={ctype}&draftGroupId={dg}", as_json=False)
+    try:
+        txt = dk_get(f"https://www.draftkings.com/lineup/getavailableplayerscsv?contestTypeId={ctype}&draftGroupId={dg}", as_json=False)
+    except Exception:
+        return dk_players_api(dg, ctype)
     rows = list(csv.DictReader(io.StringIO(txt)))
     out = []
     for r in rows:
@@ -116,6 +163,52 @@ def dk_players(dg, ctype=21):
                         dkavg=float(r["AvgPointsPerGame"] or 0), status=(r["Status"] or "").strip()))
         if ctype != 21: out[-1]["slot"] = r["Roster Position"]
     return out
+
+def dk_players_api(dg, ctype=21):
+    """Same rows as the salary CSV, from DK's draftables API (used when the CSV download is refused)."""
+    d = dk_get(f"https://api.draftkings.com/draftgroups/v1/draftgroups/{dg}/draftables")
+    from zoneinfo import ZoneInfo
+    rows, seen = [], {}
+    for x in d.get("draftables", []):
+        comp = x.get("competition") or {}
+        m = re.match(r"\s*(\w+)\s*@\s*(\w+)", comp.get("name") or "")
+        if not m: continue
+        away, home = m.groups()
+        team = x.get("teamAbbreviation") or ""
+        try:
+            ko = datetime.fromisoformat(comp["startTime"].replace("Z", "+00:00")[:19] + "+00:00").astimezone(ZoneInfo("America/New_York"))
+            kickoff = ko.strftime("%m/%d/%Y %I:%M%p")
+        except Exception:
+            continue
+        avg = next((a.get("value") for a in x.get("draftStatAttributes") or [] if a.get("id") == 90), 0)
+        try: avg = float(avg)
+        except (TypeError, ValueError): avg = 0.0
+        st = (x.get("status") or "").strip()
+        rows.append(dict(id=int(x["draftableId"]), name=(x.get("displayName") or "").strip(), pos=x.get("position") or "",
+                         team=team, opp=home if team == away else away, home=team == home, salary=int(x.get("salary") or 0),
+                         game=f"{away}@{home}", kickoff=kickoff, dkavg=avg, status="" if st.lower() == "none" else st,
+                         _pid=x.get("playerId")))
+    out = []
+    if ctype == 21:  # Classic: one row per player
+        for r in rows:
+            if r["_pid"] in seen: continue
+            seen[r["_pid"]] = 1; out.append(r)
+    else:  # Showdown: each player twice, Captain is the 1.5x salary entry
+        by = {}
+        for r in rows: by.setdefault(r["_pid"], []).append(r)
+        for rs in by.values():
+            if len(rs) < 2: continue
+            rs.sort(key=lambda r: r["salary"])
+            out += [dict(rs[0], slot="FLEX"), dict(rs[-1], slot="CPT")]
+    for r in out: r.pop("_pid", None)
+    if not out: raise RuntimeError(f"no draftables for draft group {dg}")
+    return out
+
+BASE_KEYS = ("id", "name", "pos", "team", "opp", "home", "salary", "game", "kickoff", "dkavg", "status", "cptId", "cptSalary")
+def cached_players(dg):
+    """Salaries/IDs never change inside a DK draft group, so the last good build is a safe fallback."""
+    d = json.loads((ROOT / f"data/slates/{dg}.json").read_text())
+    return [{k: p[k] for k in BASE_KEYS if k in p} for p in d["players"]]
 
 # ---------- Sleeper (Rotowire) ----------
 def dk_from_stats(s, pos):
@@ -464,9 +557,14 @@ SOURCE_NAMES = ["DraftKings salary CSV", "Sleeper/Rotowire projections", "ESPN F
 def build_slate(group, srcs, team_week, adj, week):
     W = tuned_weights()
     dg, sd = group["id"], group.get("type") == "showdown"
-    players = dk_showdown_players(dg, group.get("contestTypeId", 96)) if sd else dk_players(dg)
+    try:
+        players = dk_showdown_players(dg, group.get("contestTypeId", 96)) if sd else dk_players(dg)
+    except Exception as e:
+        print(f"{group['name']} ({dg}): DraftKings players unavailable ({e}); using cached salaries", file=sys.stderr)
+        players = cached_players(dg)
     dates = sorted({datetime.strptime(p["kickoff"].split()[0], "%m/%d/%Y").strftime("%Y%m%d") for p in players})
-    games = vegas(dates)
+    try: games = vegas(dates)
+    except Exception as e: games = {}; print("vegas failed", e, file=sys.stderr)
     matched = {k: 0 for k in SOURCES}
     wks = []
     for p in players:
@@ -504,16 +602,20 @@ def main():
     a = ap.parse_args()
     week = a.week or current_week()
     if not week: sys.exit("could not detect NFL week; pass --week")
-    groups = [dict(g, type="classic") for g in classic_groups()]
-    try: groups += showdown_groups()
-    except Exception as e: print("showdown lobby failed", e, file=sys.stderr)
+    outdir = ROOT / "data/slates"; outdir.mkdir(parents=True, exist_ok=True)
+    try:
+        groups = [dict(g, type="classic") for g in classic_groups()]
+        try: groups += showdown_groups()
+        except Exception as e: print("showdown lobby failed", e, file=sys.stderr)
+    except Exception as e:
+        groups = known_groups(outdir)
+        print(f"DraftKings lobby failed ({e}); refreshing {len(groups)} known slates instead", file=sys.stderr)
     if a.draft_group: groups = [g for g in groups if g["id"] in a.draft_group]
-    if not groups: sys.exit("no upcoming DraftKings slates found")
+    if not groups: sys.exit("no upcoming DraftKings slates found (lobby unreachable and no cached slates left)")
     dates = sorted({(datetime.fromisoformat(g["start"]) + timedelta(days=d)).strftime("%Y%m%d") for g in groups for d in range(5)})
     srcs, team_week = fetch_sources(week, dates)
     ov = json.loads((ROOT / "data/overrides.json").read_text())
     adj = {norm(k): v for k, v in {**ov.get("players", {}), **ov.get("boosts", {})}.items()}
-    outdir = ROOT / "data/slates"; outdir.mkdir(parents=True, exist_ok=True)
     index = []
     try: old_index = json.loads((outdir / "index.json").read_text())["slates"]
     except Exception: old_index = []
@@ -542,6 +644,10 @@ def main():
         if f.name != "index.json" and f.name not in keep: f.unlink()
     (outdir / "index.json").write_text(json.dumps(dict(updated=datetime.now(timezone.utc).isoformat(timespec="minutes"),
                                                        week=week, default=default, slates=index), indent=1))
+    if DK_BLOCKED:
+        print(f"::warning title=DraftKings refused {len(DK_BLOCKED)} request(s)::Refreshed from cached DK salaries; "
+              f"new draft groups need the DK lobby. First error: {DK_BLOCKED[0]}")
+    if not index: sys.exit("no slate could be built")
 
 if __name__ == "__main__":
     main()
