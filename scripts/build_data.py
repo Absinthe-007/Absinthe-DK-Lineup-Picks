@@ -709,7 +709,7 @@ def main():
             slate = build_slate(g, srcs, team_week, adj, week)
         except Exception as e:
             print("slate failed", g, e, file=sys.stderr)
-            prev = next((i for i in old_index if i["id"] == g["id"]), None)
+            prev = None if g.get("src") == "dff" else next((i for i in old_index if i["id"] == g["id"]), None)
             if prev and (outdir / f"{g['id']}.json").exists(): index.append(prev)  # keep the last good build
             continue
         if not slate["players"]:
