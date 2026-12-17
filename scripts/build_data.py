@@ -409,10 +409,12 @@ def dff_proj():
     dates = [d["start_date"] for d in get(f"{base}/data/slates/recent/NFL/draftkings?date={today}&url=")["dates"] if d["start_date"] >= today]
     for dt in dates:
         for sl in get(f"{base}/data/slates/recent/NFL/draftkings?date={dt}&url=").get("slates", []):
+            if not out: print("dff slate fields:", json.dumps(sl)[:800], file=sys.stderr)
             path = "showdown-single-game-projections" if str(sl.get("showdown_flag")) == "1" else "projections"
             html = get(f"{base}/nfl/{path}/draftkings/{dt}?slate={sl['url']}", as_json=False)
             for tr in re.findall(r'<tr class="[^"]*projections-listing[^>]*>', html):
                 r = dict(re.findall(r'data-([a-z_0-9]+)=\s*"([^"]*)"', tr))
+                if not out: print("dff row fields:", json.dumps(r)[:1200], file=sys.stderr)
                 pts = _num(r.get("ppg_proj"))
                 if pts <= 0 or not r.get("week"): continue
                 who = "DST" if r.get("pos") == "DST" else norm(r.get("name", ""))
