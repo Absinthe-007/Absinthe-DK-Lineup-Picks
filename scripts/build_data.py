@@ -204,6 +204,74 @@ def dk_players_api(dg, ctype=21):
     if not out: raise RuntimeError(f"no draftables for draft group {dg}")
     return out
 
+# ---------- DailyFantasyFuel fallback for slates the DK lobby can't show us ----------
+# DFF publishes every DraftKings NFL slate with DK salaries, positions, matchups and injury tags, but not DK's
+# draft group or player IDs. Slates built from it get stand-in IDs and noDkIds=True, so the site still builds
+# lineups but can't make the DK upload CSV for them.
+DFF = "https://www.dailyfantasyfuel.com"
+
+def dff_groups():
+    today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    dates = [d["start_date"] for d in get(f"{DFF}/data/slates/recent/NFL/draftkings?date={today}&url=")["dates"]
+             if d["start_date"] >= today]
+    out = []
+    for dt in dates[:7]:
+        for sl in get(f"{DFF}/data/slates/recent/NFL/draftkings?date={dt}&url=").get("slates", []):
+            try:
+                hhmm = datetime.strptime(sl["start_hhmm"].strip().upper(), "%I:%M%p").strftime("%H:%M")
+            except Exception:
+                continue
+            sd = str(sl.get("showdown_flag")) == "1"
+            games = int(sl.get("game_count") or 0)
+            if (sd and games != 1) or (not sd and games < 2): continue
+            out.append(dict(id=int(sl["url"], 36), name=(sl.get("slate_type") or ("Showdown" if sd else "Main")).strip(),
+                            start=f"{dt}T{hhmm}", games=games, featured=False, type="showdown" if sd else "classic",
+                            src="dff", dffUrl=sl["url"], dffDate=dt))
+    return out
+
+def dff_kickoffs(dates):
+    """'AWAY@HOME' -> 'MM/DD/YYYY HH:MMAM' (ET) from ESPN's scoreboard, the format the DK CSV uses."""
+    from zoneinfo import ZoneInfo
+    out = {}
+    for dt in dates:
+        for ev in get(f"https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates={dt}").get("events", []):
+            c = ev["competitions"][0]
+            t = {x["homeAway"]: tm(x["team"]["abbreviation"]) for x in c["competitors"]}
+            ko = datetime.fromisoformat(ev["date"].replace("Z", "+00:00")).astimezone(ZoneInfo("America/New_York"))
+            out[f"{t['away']}@{t['home']}"] = ko.strftime("%m/%d/%Y %I:%M%p")
+    return out
+
+def dff_players(group):
+    sd = group["type"] == "showdown"
+    path = "showdown-single-game-projections" if sd else "projections"
+    html = get(f"{DFF}/nfl/{path}/draftkings/{group['dffDate']}?slate={group['dffUrl']}", as_json=False)
+    rows = [dict(re.findall(r'data-([a-z_0-9]+)=\s*"([^"]*)"', tr))
+            for tr in re.findall(r'<tr class="[^"]*projections-listing[^>]*>', html)]
+    rows = [r for r in rows if r.get("name") and r.get("team") and r.get("salary")]
+    dates = sorted({r["start_date"].replace("-", "") for r in rows if r.get("start_date")})
+    kick = dff_kickoffs(dates)
+    out, seen = [], set()
+    for r in rows:
+        team, opp = tm(r["team"]), tm(r.get("opp", ""))
+        home = r.get("loc", "").strip().lower() == "vs"
+        game = f"{opp}@{team}" if home else f"{team}@{opp}"
+        if game not in kick or (r["name"], team) in seen: continue
+        seen.add((r["name"], team))
+        pid = int(re.sub(r"[^0-9A-Za-z]", "", r.get("player_id") or "") or "0", 36) or abs(hash((r["name"], team))) % 10**8
+        try: avg = float(r.get("szn_avg") or 0)
+        except ValueError: avg = 0.0
+        p = dict(id=pid, name=r["name"].strip(), pos="DST" if r.get("pos") in ("DST", "DEF", "D") else r.get("pos", ""),
+                 team=team, opp=opp, home=home, salary=int(float(r["salary"])), game=game, kickoff=kick[game],
+                 dkavg=avg, status=(r.get("inj") or "").strip().upper())
+        if sd:
+            p.update(cptId=pid + 10**9, cptSalary=int(round(p["salary"] * 1.5 / 100.0) * 100))
+        out.append(p)
+    if not out: raise RuntimeError(f"no DailyFantasyFuel players for slate {group['dffUrl']}")
+    return out
+
+def same_slate(a, b):
+    return a["type"] == b["type"] and a["start"][:16] == b["start"][:16] and int(a["games"]) == int(b["games"])
+
 BASE_KEYS = ("id", "name", "pos", "team", "opp", "home", "salary", "game", "kickoff", "dkavg", "status", "cptId", "cptSalary")
 def cached_players(dg):
     """Salaries/IDs never change inside a DK draft group, so the last good build is a safe fallback."""
@@ -409,12 +477,10 @@ def dff_proj():
     dates = [d["start_date"] for d in get(f"{base}/data/slates/recent/NFL/draftkings?date={today}&url=")["dates"] if d["start_date"] >= today]
     for dt in dates:
         for sl in get(f"{base}/data/slates/recent/NFL/draftkings?date={dt}&url=").get("slates", []):
-            if not out: print("dff slate fields:", json.dumps(sl)[:800], file=sys.stderr)
             path = "showdown-single-game-projections" if str(sl.get("showdown_flag")) == "1" else "projections"
             html = get(f"{base}/nfl/{path}/draftkings/{dt}?slate={sl['url']}", as_json=False)
             for tr in re.findall(r'<tr class="[^"]*projections-listing[^>]*>', html):
                 r = dict(re.findall(r'data-([a-z_0-9]+)=\s*"([^"]*)"', tr))
-                if not out: print("dff row fields:", json.dumps(r)[:1200], file=sys.stderr)
                 pts = _num(r.get("ppg_proj"))
                 if pts <= 0 or not r.get("week"): continue
                 who = "DST" if r.get("pos") == "DST" else norm(r.get("name", ""))
@@ -560,8 +626,10 @@ def build_slate(group, srcs, team_week, adj, week):
     W = tuned_weights()
     dg, sd = group["id"], group.get("type") == "showdown"
     try:
-        players = dk_showdown_players(dg, group.get("contestTypeId", 96)) if sd else dk_players(dg)
+        if group.get("src") == "dff": players = dff_players(group)
+        else: players = dk_showdown_players(dg, group.get("contestTypeId", 96)) if sd else dk_players(dg)
     except Exception as e:
+        if group.get("src") == "dff": raise
         print(f"{group['name']} ({dg}): DraftKings players unavailable ({e}); using cached salaries", file=sys.stderr)
         players = cached_players(dg)
     dates = sorted({datetime.strptime(p["kickoff"].split()[0], "%m/%d/%Y").strftime("%Y%m%d") for p in players})
@@ -578,7 +646,9 @@ def build_slate(group, srcs, team_week, adj, week):
     return dict(updated=datetime.now(timezone.utc).isoformat(timespec="minutes"), week=min(wks or [week]), season=SEASON,
                 type="showdown" if sd else "classic", draftGroupId=dg, slateName=group["name"], start=group["start"],
                 games=[games[k] for k in sorted({p["game"] for p in players}) if k in games],
-                players=sorted(players, key=lambda p: -p["proj"]), matched=matched, sources=SOURCE_NAMES)
+                players=sorted(players, key=lambda p: -p["proj"]), matched=matched,
+                sources=(["DailyFantasyFuel DraftKings salaries (DK lobby unreachable)"] + SOURCE_NAMES[1:]) if group.get("src") == "dff" else SOURCE_NAMES,
+                **({"noDkIds": True} if group.get("src") == "dff" else {}))
 
 def fetch_sources(week, dates):
     """Every projection source, each isolated so one failure never breaks the build."""
@@ -612,6 +682,12 @@ def main():
     except Exception as e:
         groups = known_groups(outdir)
         print(f"DraftKings lobby failed ({e}); refreshing {len(groups)} known slates instead", file=sys.stderr)
+        try:
+            extra = [g for g in dff_groups() if not any(same_slate(g, k) for k in groups)]
+            groups += extra
+            print(f"added {len(extra)} slates from DailyFantasyFuel (no DK player IDs)", file=sys.stderr)
+        except Exception as e2:
+            print("DailyFantasyFuel slates failed", e2, file=sys.stderr)
     if a.draft_group: groups = [g for g in groups if g["id"] in a.draft_group]
     if not groups: sys.exit("no upcoming DraftKings slates found (lobby unreachable and no cached slates left)")
     dates = sorted({(datetime.fromisoformat(g["start"]) + timedelta(days=d)).strftime("%Y%m%d") for g in groups for d in range(5)})
@@ -622,6 +698,10 @@ def main():
     try: old_index = json.loads((outdir / "index.json").read_text())["slates"]
     except Exception: old_index = []
     main_id = next((x["id"] for x in groups if x["type"] == "classic" and x["name"] == "Main"), None)
+    if main_id is None:  # DFF slate names: the biggest Sunday 1 PM classic slate is the Main slate
+        sun = [x for x in groups if x["type"] == "classic" and x["start"].endswith("T13:00")]
+        if sun:
+            m = max(sun, key=lambda x: x["games"]); m["name"] = "Main"; main_id = m["id"]
     for g in groups:
         try:
             slate = build_slate(g, srcs, team_week, adj, week)
@@ -633,7 +713,8 @@ def main():
         if not slate["players"]:
             print(f"{g['name']} ({g['id']}): no players yet, skipped", file=sys.stderr); continue
         (outdir / f"{g['id']}.json").write_text(json.dumps(slate, separators=(",", ":")))
-        index.append(dict({k: v for k, v in g.items() if k != "contestTypeId"}, players=len(slate["players"]), matched=slate["matched"]))
+        index.append(dict({k: v for k, v in g.items() if k not in ("contestTypeId", "dffUrl", "dffDate")},
+                          players=len(slate["players"]), matched=slate["matched"]))
         archive(slate, ROOT / "data/picks.json", slate["week"])  # snapshot under the slate's own NFL week for grading
         print(f"{g['type']} {g['name']} ({g['id']}): {len(slate['players'])} players, matched {slate['matched']}", file=sys.stderr)
         if g["id"] == main_id:
@@ -647,8 +728,8 @@ def main():
     (outdir / "index.json").write_text(json.dumps(dict(updated=datetime.now(timezone.utc).isoformat(timespec="minutes"),
                                                        week=week, default=default, slates=index), indent=1))
     if DK_BLOCKED:
-        print(f"::warning title=DraftKings refused {len(DK_BLOCKED)} request(s)::Refreshed from cached DK salaries; "
-              f"new draft groups need the DK lobby. First error: {DK_BLOCKED[0]}")
+        print(f"::warning title=DraftKings refused {len(DK_BLOCKED)} request(s)::Used cached DK salaries and DailyFantasyFuel slates; "
+              f"slates from DFF have no DK upload IDs. First error: {DK_BLOCKED[0]}")
     if not index: sys.exit("no slate could be built")
 
 if __name__ == "__main__":

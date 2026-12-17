@@ -69,7 +69,7 @@
     S = Object.assign(freshState(), store.get("state_" + slate.draftGroupId, {}));
     lineups = []; renderLineups();
     const upd = new Date(slate.updated);
-    $("#slateMeta").textContent = `NFL ${slate.season} · Week ${slate.week} · ${slate.slateName || "Main"} ${isSD ? "Showdown (Captain Mode)" : "slate · " + slate.games.length + " games"} · ${players.length} players · updated ${upd.toLocaleString([], { weekday: "short", hour: "numeric", minute: "2-digit" })}`;
+    $("#slateMeta").textContent = `NFL ${slate.season} · Week ${slate.week} · ${slate.slateName || "Main"} ${isSD ? "Showdown (Captain Mode)" : "slate · " + slate.games.length + " games"} · ${players.length} players · updated ${upd.toLocaleString([], { weekday: "short", hour: "numeric", minute: "2-digit" })}${slate.noDkIds ? " · DraftKings IDs unavailable, enter lineups by hand" : ""}`;
     $("#sources").textContent = "Sources: " + slate.sources.join(" · ");
     resolvePicks();
     bindSettings(); renderGames(); renderPlayers(); renderScen(); renderValue(); renderPicks();
@@ -330,7 +330,7 @@
 
   function renderLineups() {
     $("#lineupCount").textContent = lineups.length;
-    $("#dlCsv").disabled = !lineups.length; $("#copyCsv").disabled = !lineups.length; $("#csvBox").hidden = true;
+    $("#dlCsv").disabled = !lineups.length || !!(slate && slate.noDkIds); $("#copyCsv").disabled = !lineups.length || !!(slate && slate.noDkIds); $("#csvBox").hidden = true;
     const slots = ["QB", "RB", "RB", "WR", "WR", "WR", "TE", "FLEX", "DST"];
     const slot = (L, p, j) => L.showdown ? (p.cpt ? "CPT" : "FLEX") : slots[j];
     $("#lineups").innerHTML = lineups.map((L, i) => `<div class="lu ${L.must ? "must" : ""}"><div class="hd">#${i + 1} ${L.must ? `<span class="tag">★ Claude's must plays</span>` : ""}${L.maxMode && i === 0 ? `<span class="tag">Max points</span>` : ""}${L.scenario ? `<span>${L.scenario}</span>` : ""}<span>${fmt$(L.salary)} · ${L.proj.toFixed(1)} pts</span></div>
