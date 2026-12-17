@@ -266,7 +266,8 @@ def dff_players(group):
         if sd:
             p.update(cptId=pid + 10**9, cptSalary=int(round(p["salary"] * 1.5 / 100.0) * 100))
         out.append(p)
-    if not out: raise RuntimeError(f"no DailyFantasyFuel players for slate {group['dffUrl']}")
+    need = 2 * group["games"] * 8 if not sd else 20  # DFF's public pages often list only its top ~25 plays
+    if len(out) < need: raise RuntimeError(f"DailyFantasyFuel lists only {len(out)} players for slate {group['dffUrl']} (need {need})")
     return out
 
 def same_slate(a, b):
